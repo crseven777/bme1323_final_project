@@ -1,95 +1,103 @@
-# DermaMNIST benchmark: Pilot and staged formal experiment
+# DermaMNIST 皮肤病图像分类基准
 
-Benchmarking Transformer-Based Models for Dermatological Disease Classification — BME1323.
+本项目针对 DermaMNIST 七分类任务，比较传统机器学习、卷积神经网络和 Transformer 模型的分类表现与计算成本。项目包含数据审计、训练、验证、测试及统计分析代码，是 BME1323 课程实验的一部分。
 
-Pilot scripts reside in `run_pilot.py`. Full CUDA training and explicitly authorized test evaluation are implemented in `run_main.py`; see [UBUNTU_RUNBOOK_zh.md](UBUNTU_RUNBOOK_zh.md). Completed stages are recorded in `outputs/main/stage_status.json`. Formal PCA has completed on Mac CPU; the CUDA training stages await execution on Ubuntu.
+## 实验内容
 
-## Mac development environment
+- **基线模型**：PCA + 多项逻辑回归、ResNet18。
+- **Transformer 模型**：DeiT-Tiny、Swin-T。
+- **评估方式**：以经过校正的病灶组为分析单位，使用验证集病灶 Macro-F1 选择模型；最终在测试集上评估，并进行配对 Bootstrap 分析。
+- **稳健性实验**：使用固定的 50% 病灶训练子集，比较 ResNet18 和 DeiT-Tiny。
 
-An independent native arm64 Conda Python 3.12 environment is installed at `.conda`; system Python is unchanged.
+正式实验配置见 [configs/main.yaml](configs/main.yaml)。深度模型的完整训练使用三个随机种子；50% 子集实验使用一个种子。实验设计和背景见 [PROJECT_PLAN_zh.md](PROJECT_PLAN_zh.md)。
 
-From the **parent project directory**, activate it with:
+## 实验结果与进度
+
+当前项目记录显示，PCA、三个深度模型、50% 子集实验以及最终测试和统计阶段均已完成。具体进度以 [outputs/main/stage_status.json](outputs/main/stage_status.json) 为准。
+
+- [中文实验报告](outputs/main/main_report_zh.md)
+- [英文实验摘要](outputs/main/experiment_summary_en.md)
+- [最终指标汇总](outputs/main/final_metrics_summary.csv)
+- [最终结果图表](outputs/main/figures/final/)
+- [PCA 验证报告](outputs/main/PCA_LogReg_report_zh.md)
+
+Pilot 实验用于前期可行性检查和模型选择；其验证结果不应视为独立测试结果。正式实验同样需要结合报告中的数据划分、局限性和统计结果解读。
+
+## 仓库内容
+
+```text
+configs/                 实验配置和预训练权重版本
+src/                     数据处理、训练、评估和报告代码
+scripts/                 Ubuntu 环境安装与分阶段运行脚本
+tests/                   正式实验相关测试
+outputs/                 审计记录、实验结果和报告
+run_pilot.py             Pilot 实验入口
+run_main.py              正式实验入口
+transfer.py              跨系统迁移包工具
+```
+
+按照 [.gitignore](.gitignore)，数据集、本地环境、模型权重、checkpoint 和迁移包不随仓库上传。因此，仅克隆仓库不能直接恢复已有训练，也不能保证完整复现所有结果；需要另外获取对应数据和权重。上传或公开仓库前，也请检查 `outputs/` 中的记录和预测文件是否适合分享。
+
+## Ubuntu 环境准备
+
+正式深度模型训练配置针对 Ubuntu 和 NVIDIA RTX 4060。需要先安装 Conda、NVIDIA 驱动，并确认 `nvidia-smi` 可用。在项目根目录运行：
 
 ```bash
-conda activate "$PWD/dermamnist_benchmark/.conda"
-cd dermamnist_benchmark
+bash scripts/setup_ubuntu.sh
+conda activate "$PWD/.conda-ubuntu"
+```
+
+安装脚本会创建 Python 3.12 环境，安装固定版本的依赖并检查 CUDA；不会启动训练。单独检查环境可运行：
+
+```bash
 python -m pip check
-python run_pilot.py environment --tag terminal
+python run_main.py environment --require-cuda
 ```
 
-To recreate from inside `dermamnist_benchmark`:
+预训练权重版本记录在 [configs/pretrained_revisions.json](configs/pretrained_revisions.json)。准备数据与权重：
 
 ```bash
-conda create --prefix "$PWD/.conda" python=3.12 pip -y
-conda activate "$PWD/.conda"
-python -m pip install -r requirements-lock.txt
+python run_main.py prepare-data --download
+python run_main.py prepare-weights
+python run_main.py prepare-subset
+python run_main.py status
 ```
 
-`outputs/audit/conda-explicit.txt` locks Conda packages; `requirements-lock.txt` locks the complete pip environment. Use the same arm64 architecture. MPS may be inaccessible inside an application sandbox even when accessible in a normal terminal. Full deep training fails explicitly when MPS is unavailable; `--cpu-smoke` permits only bounded smoke steps.
+数据准备会核对锁定清单及数据完整性。首次下载需要网络；请遵守数据集和预训练权重各自的使用许可。已有数据时可以省略 `--download`。正式实验使用锁定的清单和已有阶段记录；若缺少必要的历史文件或 checkpoint，命令可能无法直接继续或复现已有实验。
 
-`configs/pretrained_revisions.json` pins the exact Hugging Face snapshots actually downloaded for this run. Their SHA256 values are recorded in `outputs/audit/pretrained_weights.json`; later reruns do not follow a changing `main` revision.
+## 运行正式实验
 
-## Exact run sequence
-
-Run in the activated environment from this directory, one model at a time:
+每条命令只启动一个模型阶段，完成后验证并退出，不会自动启动下一阶段。以下为完整训练阶段的命令，按实验顺序分别执行：
 
 ```bash
-python -c 'from medmnist import DermaMNIST; DermaMNIST(root="data", size=224, split="train", download=True)'
-git clone --filter=blob:none --sparse https://github.com/kakumarabhishek/Corrected-Skin-Image-Datasets.git data/metadata/Corrected-Skin-Image-Datasets
-git -C data/metadata/Corrected-Skin-Image-Datasets sparse-checkout set DermaMNIST/DermaMNIST_Analysis DermaMNIST/HAM10000_DuplicateConfirmation/AnalysesOutputFiles
-git -C data/metadata/Corrected-Skin-Image-Datasets checkout ac655ac5a5b93264c57d69d6d520778d915bfc89
-python run_pilot.py prefetch
-python run_pilot.py audit
-python run_pilot.py pca
-python run_pilot.py smoke
-python run_pilot.py train --model ResNet18
-python run_pilot.py train --model DeiT-Tiny
-python run_pilot.py train --model Swin-T
-python run_pilot.py check
-python run_pilot.py report
+bash scripts/run_stage.sh ResNet18 full
+bash scripts/run_stage.sh DeiT-Tiny full
+bash scripts/run_stage.sh Swin-T full
 ```
 
-Skip clone/download when already present. Audit uses the repository's official-28-MD5 reference only to check the explicit split/index mapping against 224 image content; it never uses upscaled 28 images for training. Test arrays are read only for integrity, content correspondence and grouping; no test model predictions or performance are computed. Group conflicts, if any, are excluded before sampling. The predeclared split priority is train > validation > test.
-
-`audit` refuses to overwrite a different fixed manifest. Model commands verify manifest SHA256. If mapping verification fails conservatively, all methods use the same official image-stratified exploratory manifests and formal independent evaluation remains blocked. Never treat exact-pixel deduplication as resolving lesion leakage.
-
-Training resumes from each `*_last.pt`, retaining optimizer, RNG, loader-generator and selected-best state. It checks configuration and manifest identity. Smoke uses independent model initialization; its updates do not enter the five-epoch result. `*_best.pt` is reloaded for validation predictions. If a real OOM occurs, retain `outputs/audit/failures.jsonl`, reduce microbatch using `--microbatch`, and restart that model from pretrained weights with the old checkpoints moved to a separate failure directory. Do not mix configurations in the result table. Effective batch is preserved by accumulation. No frozen-feature substitute is implemented.
-
-## Outputs
-
-- `outputs/audit/`: environment comparison, source hashes, data counts, content/index verification, group overlaps, split movements, checks and failures.
-- `outputs/pilot/`: fixed manifests and their hashes, all PCA candidates, epoch history, runtime/memory samples, image probabilities, grouped probabilities when reliable, metrics, five figures, Chinese report and English Proposal summary.
-- `checkpoints/pilot/`: PCA pipeline, smoke checkpoints, best and resumable last deep checkpoints.
-
-Full parameter counts are measured after replacing each head with seven classes. PCA numerical storage counts are not directly comparable to neural trainable-parameter counts. Balanced accuracy equals macro recall. Validation is reused for model/checkpoint selection; these are pilot results, without final-test or confirmatory superiority claims.
-
-## Staged formal experiment
-
-The user requires one model stage per instruction. After a completed stage, return results and the next-model time estimate, exit, and wait for explicit user input. Do not start another model, a background queue, a scheduled job, or test evaluation.
-
-`configs/main.yaml` and `outputs/main/protocol_lock.json` lock the formal protocol, source hashes, pinned weights and full cleaned manifests. The full training set contains 8,055 images / 5,667 corrected lesion groups; it is separate from the 20% Pilot training sample. Validation is unchanged. The locked test manifest is metadata only until the separately authorized final evaluation stage.
-
-Stage 1 is implemented and completed: **PCA + multinomial logistic regression**, seed 0, nine candidates. From the parent project directory, the exact training command was:
+50% 训练子集实验分别运行：
 
 ```bash
-dermamnist_benchmark/.conda/bin/python dermamnist_benchmark/run_main.py --model PCA_LogReg --seed 0 --environment-tag unsandboxed
+bash scripts/run_stage.sh ResNet18 half
+bash scripts/run_stage.sh DeiT-Tiny half
 ```
 
-Use a process with access to MPS/system diagnostics for the preflight and complete memory/swap measurements. This PCA model itself uses CPU. `--environment-only --environment-tag sandbox` saves a separate restricted-process comparison. The command has no default model and no all-model mode. All CUDA main, robustness, test, statistics and reporting stages are now implemented; see UBUNTU_RUNBOOK_zh.md. The Pilot five-epoch trainer is not a substitute for the formal protocol.
+各阶段受实验状态和协议约束；已有完成记录时，请先检查 `python run_main.py status`，不要直接覆盖结果。训练中断后，保留原配置和 checkpoint，再运行对应阶段命令可尝试恢复。更多命令和参数可通过 `python run_main.py --help` 查看。
 
-The formal deep protocol is already fixed: three seeds, two head epochs, up to twenty full-parameter epochs with a per-finetuning-epoch cosine schedule, patience five counted only in finetuning, and checkpoint selection across both stages. No deep formal model has been started at stage 1.
-
-PCA search resumes from validated completed candidates in `checkpoints/main/PCA_LogReg_last.joblib`; an interrupted single LBFGS fit restarts that candidate. The best complete pipeline is `PCA_LogReg_best.joblib`. Identity and source hashes are checked before reuse; completed stages verify their saved artifacts and do not refit. Original Pilot files are retained unchanged.
-
-Read `outputs/main/PCA_LogReg_report_zh.md` for validation results, numerical checks, costs and the next-model estimate. `outputs/main/stage_status.json` records completed/awaiting-user stages; `stage1_checks.json` independently checks the saved probabilities, grid tie-break, manifests, restoration state, unchanged Pilot artifacts and process exit. No test predictions are generated by the stage-1 command.
+所有训练阶段完成后，最终测试需要单独启动：
 
 ```bash
-dermamnist_benchmark/.conda/bin/python dermamnist_benchmark/verify_main_stage.py
-dermamnist_benchmark/.conda/bin/python -c 'from dermamnist_benchmark.src.main_stage_report import report; report()'
+bash scripts/run_test.sh --authorize-test
 ```
 
-## Ubuntu RTX 4060 execution
+PCA 阶段使用 CPU；历史结果由 Mac 环境生成。深度模型正式训练要求 CUDA，不能用 CPU smoke test 替代。不同设备和环境也不保证逐位复现。
 
-All formal code is implemented on the Mac; actual CUDA validation and training must run on the Ubuntu GPU computer. Start with [UBUNTU_RUNBOOK_zh.md](UBUNTU_RUNBOOK_zh.md). `scripts/run_stage.sh` runs exactly one model stage, checks its child process exit and returns. There is no automatic next-model queue.
+## Pilot 实验
 
-Use `transfer.py build --with-data --with-weights` to create a portable bundle without the Mac Conda environment, unrelated repository objects or redundant extracted image caches. The included formal PCA remains the original Mac CPU fit. Ubuntu dependencies and diagnostics are stored separately; the historical protocol, PCA checkpoint and Pilot results are preserved.
+Pilot 入口提供环境检查、数据审计、PCA、smoke test、模型训练及报告等命令：
+
+```bash
+python run_pilot.py --help
+```
+
+Pilot 配置见 [configs/pilot.yaml](configs/pilot.yaml)，结果位于 `outputs/pilot/`。Pilot 与正式实验使用不同的训练规模和流程，请分别解读。
