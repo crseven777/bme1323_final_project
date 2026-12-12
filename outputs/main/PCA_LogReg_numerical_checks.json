@@ -1,0 +1,18 @@
+{
+  "all_parameters_finite": true,
+  "pca_fitted_rows": 8055,
+  "scaler_fitted_rows": 8055,
+  "train_mean_exact_match": true,
+  "orthogonality_max_abs_error": 1.8631770108967771e-06,
+  "first8_train_projection_variance_max_relative_error": 1.8562491343231298e-06,
+  "nonBLAS_float64_all_val_projection_max_abs_error": 0.0003127490331493732,
+  "nonBLAS_float64_all_val_probability_max_abs_error": 1.8381087645513716e-05,
+  "all_validation_argmax_identical": true,
+  "fixed_tolerances": {
+    "orthogonality": 0.0001,
+    "first8_variance_relative": 0.001,
+    "projection_absolute": 0.0005,
+    "probability_absolute": 0.0001
+  },
+  "limitation": "Fitted moments and full validation inference independently checked; not an independent non-BLAS refit of randomized SVD."
+}

@@ -1,0 +1,16 @@
+{
+  "test_lock_sha256": "4a58c040bb19a9a9f47c3b4d488e121fccd06c57d08c8887c5fda4a664f66d32",
+  "model": "Swin-T",
+  "seed": 0,
+  "budget": "full",
+  "test_inference_and_load_s": 6.778821531999711,
+  "device": "cuda:0",
+  "artifacts": {
+    "outputs/main/test/Swin-T_full_seed0/test_image_confusion.json": "2a496e95929f7faf25dc88c6e280fded2e9dbbbd7e162e7e43763a7c791cf108",
+    "outputs/main/test/Swin-T_full_seed0/test_metrics.csv": "4d7d9a517ebac6bd9678374e5260d4e0ced698f2e4496b29b1846ecce20e47b3",
+    "outputs/main/test/Swin-T_full_seed0/test_image.csv": "47792942d4f3ac337c3713f9c814984ae5c08c6772403970943aa1ec9eba267c",
+    "outputs/main/test/Swin-T_full_seed0/test_class_metrics.csv": "6a1a39e6856c7d1b4cb49f4f7c8e65a4925bb140e73182d4c2eee983f53d2160",
+    "outputs/main/test/Swin-T_full_seed0/test_lesion_confusion.json": "2f39f04a0e9d22a4411e4e6a74723acc6374ed0df49c938f96be5a447615b851",
+    "outputs/main/test/Swin-T_full_seed0/test_lesion.csv": "61ec918208ed77d13f93dc53798296fa3c0274acc5eee6c265ad15d41e490b48"
+  }
+}

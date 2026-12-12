@@ -1,0 +1,29 @@
+{
+  "model": "DeiT-Tiny",
+  "seed": 1,
+  "budget": "full",
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "training_driver_versions": [
+    "580.196.07"
+  ],
+  "load_pretrained_s": 0.14989476399932755,
+  "training_wall_s": 868.9765604330005,
+  "final_restore_validation_s": 1.6944204199999149,
+  "timing_scope": "active train/validation/checkpoint wall time, excludes pretrained load, interruptions and final restore check; a crash may lose uncommitted current-epoch time",
+  "total_parameters": 5525767,
+  "trainable_parameters_head": 1351,
+  "trainable_parameters_finetune": 5525767,
+  "microbatch": 8,
+  "gradient_accumulation": 4,
+  "train_images": 8055,
+  "epochs": 16,
+  "best_epoch": 11,
+  "cuda_peak_allocated_bytes": 408339456,
+  "cuda_peak_reserved_bytes": 432013312,
+  "peak_sampled_rss_bytes": 2966921216,
+  "peak_sampled_system_used_bytes": 8119975936,
+  "peak_sampled_swap_used_bytes": 0,
+  "minimum_sampled_available_bytes": 25254412288,
+  "memory_sampling_interval_s": 1
+}

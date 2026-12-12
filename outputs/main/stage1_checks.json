@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-09T14:26:08+0800",
+  "metric_max_abs_error": 5.551115123125783e-17,
+  "class_metrics_and_confusion_match": true,
+  "manifest_and_artifact_hashes_verified": true,
+  "fitted_rows": 8055,
+  "complete_candidates": 9,
+  "tie_break_verified": true,
+  "completed_stage_reentry_did_not_refit_or_modify_outputs": true,
+  "pilot_artifacts_unchanged": true,
+  "test_model_predictions": 0,
+  "training_pid": 33326,
+  "process_exit_verified": true,
+  "remaining_stages": "awaiting_user_start",
+  "background_queue": false
+}

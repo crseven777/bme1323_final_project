@@ -1,0 +1,16 @@
+TEST EVALUATED: PCA_LogReg full 0
+TEST EVALUATED: ResNet18 full 0
+TEST EVALUATED: ResNet18 full 1
+TEST EVALUATED: ResNet18 full 2
+TEST EVALUATED: DeiT-Tiny full 0
+TEST EVALUATED: DeiT-Tiny full 1
+TEST EVALUATED: DeiT-Tiny full 2
+TEST EVALUATED: Swin-T full 0
+TEST EVALUATED: Swin-T full 1
+TEST EVALUATED: Swin-T full 2
+TEST EVALUATED: ResNet18 half 0
+TEST EVALUATED: DeiT-Tiny half 0
+Requested command finished. No next model was started or queued.
+Test/statistics artifacts verified; no model was started.
+Requested command finished. No next model was started or queued.
+Final evaluation has completed and its process has exited.

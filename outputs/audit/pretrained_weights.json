@@ -1,0 +1,130 @@
+{
+  "models": [
+    {
+      "name": "ResNet18",
+      "model_id": "resnet18.tv_in1k",
+      "download_load_seconds": 8.271915624995017,
+      "pretrained_config": {
+        "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+        "hf_hub_id": "timm/resnet18.tv_in1k",
+        "architecture": "resnet18",
+        "tag": "tv_in1k",
+        "custom_load": false,
+        "input_size": [
+          3,
+          224,
+          224
+        ],
+        "fixed_input_size": false,
+        "interpolation": "bilinear",
+        "crop_pct": 0.875,
+        "crop_mode": "center",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "num_classes": 1000,
+        "pool_size": [
+          7,
+          7
+        ],
+        "first_conv": "conv1",
+        "classifier": "fc",
+        "license": "bsd-3-clause",
+        "origin_url": "https://github.com/pytorch/vision"
+      },
+      "total_parameters_7class": 11180103
+    },
+    {
+      "name": "DeiT-Tiny",
+      "model_id": "deit_tiny_patch16_224.fb_in1k",
+      "download_load_seconds": 2.940480999997817,
+      "pretrained_config": {
+        "url": "https://dl.fbaipublicfiles.com/deit/deit_tiny_patch16_224-a1311bcf.pth",
+        "hf_hub_id": "timm/deit_tiny_patch16_224.fb_in1k",
+        "architecture": "deit_tiny_patch16_224",
+        "tag": "fb_in1k",
+        "custom_load": false,
+        "input_size": [
+          3,
+          224,
+          224
+        ],
+        "fixed_input_size": true,
+        "interpolation": "bicubic",
+        "crop_pct": 0.9,
+        "crop_mode": "center",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "num_classes": 1000,
+        "pool_size": null,
+        "first_conv": "patch_embed.proj",
+        "classifier": "head",
+        "license": "apache-2.0"
+      },
+      "total_parameters_7class": 5525767
+    },
+    {
+      "name": "Swin-T",
+      "model_id": "swin_tiny_patch4_window7_224.ms_in1k",
+      "download_load_seconds": 11.438927999988664,
+      "pretrained_config": {
+        "url": "https://github.com/SwinTransformer/storage/releases/download/v1.0.0/swin_tiny_patch4_window7_224.pth",
+        "hf_hub_id": "timm/swin_tiny_patch4_window7_224.ms_in1k",
+        "architecture": "swin_tiny_patch4_window7_224",
+        "tag": "ms_in1k",
+        "custom_load": false,
+        "input_size": [
+          3,
+          224,
+          224
+        ],
+        "fixed_input_size": true,
+        "interpolation": "bicubic",
+        "crop_pct": 0.9,
+        "crop_mode": "center",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "num_classes": 1000,
+        "pool_size": [
+          7,
+          7
+        ],
+        "first_conv": "patch_embed.proj",
+        "classifier": "head.fc",
+        "license": "mit"
+      },
+      "total_parameters_7class": 27524737
+    }
+  ],
+  "files": {
+    ".cache/huggingface/hub/models--timm--deit_tiny_patch16_224.fb_in1k/blobs/21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e",
+    ".cache/huggingface/hub/models--timm--deit_tiny_patch16_224.fb_in1k/snapshots/80e968688553f219e4a86f940ed945a23709c16f/model.safetensors": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e",
+    ".cache/huggingface/hub/models--timm--swin_tiny_patch4_window7_224.ms_in1k/blobs/fb01861f793143135fa0d6cd97b1631e4b33eaa3ee162bbea9e62de1c76ebac1": "fb01861f793143135fa0d6cd97b1631e4b33eaa3ee162bbea9e62de1c76ebac1",
+    ".cache/huggingface/hub/models--timm--swin_tiny_patch4_window7_224.ms_in1k/snapshots/4cc3a7275b50b53a7bec45f32c236ebe64227cff/model.safetensors": "fb01861f793143135fa0d6cd97b1631e4b33eaa3ee162bbea9e62de1c76ebac1",
+    ".cache/huggingface/hub/models--timm--resnet18.tv_in1k/blobs/694f673df6520a3158624e8a89af086f59923ee4cd7436fe5bc3bc71d295ad81": "694f673df6520a3158624e8a89af086f59923ee4cd7436fe5bc3bc71d295ad81",
+    ".cache/huggingface/hub/models--timm--resnet18.tv_in1k/snapshots/bbd144b3e5565108aad885f145491d11bc6ce807/model.safetensors": "694f673df6520a3158624e8a89af086f59923ee4cd7436fe5bc3bc71d295ad81"
+  }
+}

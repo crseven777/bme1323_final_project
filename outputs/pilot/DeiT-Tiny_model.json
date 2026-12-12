@@ -1,0 +1,48 @@
+{
+  "model_id": "deit_tiny_patch16_224.fb_in1k",
+  "pretrained_config": {
+    "url": "https://dl.fbaipublicfiles.com/deit/deit_tiny_patch16_224-a1311bcf.pth",
+    "hf_hub_id": "timm/deit_tiny_patch16_224.fb_in1k",
+    "architecture": "deit_tiny_patch16_224",
+    "tag": "fb_in1k",
+    "custom_load": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "fixed_input_size": true,
+    "interpolation": "bicubic",
+    "crop_pct": 0.9,
+    "crop_mode": "center",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "num_classes": 1000,
+    "pool_size": null,
+    "first_conv": "patch_embed.proj",
+    "classifier": "head",
+    "license": "apache-2.0"
+  },
+  "total_parameters": 5525767,
+  "class_weights": [
+    4.326145648956299,
+    2.7295918464660645,
+    1.29539954662323,
+    11.464285850524902,
+    1.1698250770568848,
+    0.21753862500190735,
+    10.918367385864258
+  ],
+  "bn_running_statistics": "fixed; affine trainable during finetune",
+  "preprocessing_deviation": "Unified direct bilinear resize 224 with no center crop; rotations +/-15 degrees; ImageNet mean/std shared.",
+  "precision": "float32",
+  "scheduler": "constant LR within each stage in this fixed 2+3 pilot"
+}

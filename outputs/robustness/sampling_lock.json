@@ -1,0 +1,28 @@
+{
+  "protocol_sha256": "199dffca481305e9abc059e1a4e9c65d54915a7dc60109dfe81ca5daa9e7a4a0",
+  "seed": 0,
+  "fraction": 0.5,
+  "unit": "corrected lesion group",
+  "rule": "sorted groups, numpy default_rng, per-class round(n*fraction), retain all images",
+  "manifest_sha256": "2bd585761a5bd23d7cb5454c51f4b2e778c747bb4faad7b9dca91631337894b9",
+  "images": 4012,
+  "groups": 2833,
+  "image_class_counts": {
+    "0": 128,
+    "1": 223,
+    "2": 464,
+    "3": 51,
+    "4": 507,
+    "5": 2585,
+    "6": 54
+  },
+  "group_class_counts": {
+    "0": 86,
+    "1": 131,
+    "2": 286,
+    "3": 30,
+    "4": 261,
+    "5": 2002,
+    "6": 37
+  }
+}

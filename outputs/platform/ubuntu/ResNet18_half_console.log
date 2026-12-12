@@ -1,0 +1,31 @@
+ResNet18 budget=half seed=0 epoch=1 head: val_F1=0.233324 best=0.233324 train=15.1s val=1.2s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=half seed=0 epoch=2 head: val_F1=0.313564 best=0.313564 train=13.7s val=1.1s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=half seed=0 epoch=3 finetune: val_F1=0.440066 best=0.440066 train=19.3s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~6.6 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=4 finetune: val_F1=0.616664 best=0.616664 train=18.9s val=1.2s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~6.2 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=5 finetune: val_F1=0.525376 best=0.616664 train=19.4s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~5.9 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=6 finetune: val_F1=0.630068 best=0.630068 train=20.2s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~5.6 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=7 finetune: val_F1=0.614493 best=0.630068 train=20.1s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~5.3 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=8 finetune: val_F1=0.621658 best=0.630068 train=18.7s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~4.9 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=9 finetune: val_F1=0.597614 best=0.630068 train=19.7s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~4.5 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=10 finetune: val_F1=0.596667 best=0.630068 train=20.2s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~4.2 min; early stopping may shorten it.
+ResNet18 budget=half seed=0 epoch=11 finetune: val_F1=0.620314 best=0.630068 train=19.7s val=1.5s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~3.9 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "ResNet18", "seed": 0, "metrics": [{"macro_f1": 0.5944001498881756, "accuracy": 0.781718963165075, "balanced_accuracy": 0.682655715251989, "macro_ovr_auc": 0.9595009503486968, "n": 733, "model": "ResNet18", "seed": 0, "budget": "half", "split": "validation", "unit": "image"}, {"macro_f1": 0.6300680463384848, "accuracy": 0.8207547169811321, "balanced_accuracy": 0.7137884991817298, "macro_ovr_auc": 0.9684904959210644, "n": 636, "model": "ResNet18", "seed": 0, "budget": "half", "split": "validation", "unit": "lesion"}], "training_wall_s": 222.6714137350009}
+| seed | epochs | best_epoch | macro_f1 | accuracy | balanced_accuracy | macro_ovr_auc |
+|---|---|---|---|---|---|---|
+| 0 | 11 | 6 | 0.63007 | 0.82075 | 0.71379 | 0.96849 |
+NEXT STAGE (NOT STARTED): {"next_stage": "DeiT-Tiny_50pct", "available": true, "source": "outputs/main/runs/DeiT-Tiny/seed0/training_history.csv", "single_seed_max_epoch_s": 607.7583868905876, "stage_max_epoch_s": 607.7583868905876, "planning_reserve_30_to_60pct_s": [790.085902957764, 972.4134190249403], "scope": "Measured train/validation/checkpoint epochs, scaled by training images; excludes load/download/preflight; early stopping and thermals uncertain."}
+Requested command finished. No next model was started or queued.
+{"stage": "ResNet18_50pct", "verified_seeds": [0], "completed": true, "next_stage_started": false, "process_exit_checked": true}
+Requested command finished. No next model was started or queued.
+This model stage has finished and exited. No next model was started.

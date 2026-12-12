@@ -1,0 +1,3 @@
+macro_f1,accuracy,balanced_accuracy,macro_ovr_auc,n,model,seed,unit,split,stage,status
+0.3674672788047199,0.6057298772169167,0.4963645412918563,0.8662749938905995,733,PCA_LogReg,0,image,validation,main,completed
+0.38068920213044566,0.6525157232704403,0.5121806565480075,0.8847500323648624,636,PCA_LogReg,0,lesion,validation,main,completed

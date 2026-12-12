@@ -1,0 +1,85 @@
+{
+  "model": "Swin-T",
+  "model_id": "swin_tiny_patch4_window7_224.ms_in1k",
+  "device": "mps",
+  "microbatch": 4,
+  "load_download_s": 0.7473618329968303,
+  "input_shape": [
+    4,
+    3,
+    224,
+    224
+  ],
+  "output_shape": [
+    4,
+    7
+  ],
+  "total_parameters": 27524737,
+  "pretrained_config": {
+    "url": "https://github.com/SwinTransformer/storage/releases/download/v1.0.0/swin_tiny_patch4_window7_224.pth",
+    "hf_hub_id": "timm/swin_tiny_patch4_window7_224.ms_in1k",
+    "architecture": "swin_tiny_patch4_window7_224",
+    "tag": "ms_in1k",
+    "custom_load": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "fixed_input_size": true,
+    "interpolation": "bicubic",
+    "crop_pct": 0.9,
+    "crop_mode": "center",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "num_classes": 1000,
+    "pool_size": [
+      7,
+      7
+    ],
+    "first_conv": "patch_embed.proj",
+    "classifier": "head.fc",
+    "license": "mit"
+  },
+  "stages": [
+    {
+      "train_loss": 1.8908971233929384,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "mps_current_allocated_peak_bytes": 113800448,
+      "mps_driver_allocated_peak_bytes": 1256587264,
+      "stage": "head",
+      "seconds": 0.9681319170049392,
+      "head_updated": true,
+      "backbone_updated": false,
+      "trainable_parameters": 5383
+    },
+    {
+      "train_loss": 2.2566118212382316,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "mps_current_allocated_peak_bytes": 265044480,
+      "mps_driver_allocated_peak_bytes": 1307901952,
+      "stage": "finetune",
+      "seconds": 2.4873225839983206,
+      "head_updated": true,
+      "backbone_updated": true,
+      "trainable_parameters": 27524737
+    }
+  ],
+  "checkpoint_restore_passed": true,
+  "checkpoint_sha256": "bee06ae539c3313c41f08ee125c1dd4d3bad1f9ac5659d6707a43f9012e5b827",
+  "peak_sampled_rss_bytes": 891027456,
+  "peak_sampled_system_used_bytes": 7779516416,
+  "peak_sampled_swap_used_bytes": 0,
+  "minimum_sampled_available_bytes": 3873980416,
+  "memory_sampling_interval_s": 1
+}

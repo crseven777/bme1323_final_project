@@ -1,0 +1,5 @@
+official_split,original_index,label,pixel_sha256,sample_id
+train,2815,5,2cda7f67a7350a5c7f87904bb5e87f86021b11bbef6a9e0f7ce6eff92cd4d6ed,train:2815
+train,6521,5,2cda7f67a7350a5c7f87904bb5e87f86021b11bbef6a9e0f7ce6eff92cd4d6ed,train:6521
+val,542,5,765fdba0d89e19c6e6344bc6b0cb2a4676caf4a594d11476051c0cfac3c742f2,val:542
+val,696,5,765fdba0d89e19c6e6344bc6b0cb2a4676caf4a594d11476051c0cfac3c742f2,val:696

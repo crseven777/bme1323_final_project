@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "max_probability_error": 1.760849486387439e-05,
+  "all_argmax_identical": true,
+  "device": "CPU",
+  "original_PCA_training_device": "Mac CPU",
+  "no_refit": true
+}

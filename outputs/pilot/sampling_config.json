@@ -1,0 +1,40 @@
+{
+  "seed": 0,
+  "fraction": 0.2,
+  "unit": "corrected lesion group",
+  "rule": "per class round(fraction*n), minimum one; numpy default_rng; sorted IDs; all group images",
+  "npz_sha256": "0143c9ae425867916d9d2a7769ed1a9b7b8c5eb9324a4bb384be6ef4d42da22d",
+  "config_sha256": "7ffe9445ce97a55f510c0e5454812ccc00d05966f073aa4c339d8bf7cf795028",
+  "train_manifest_sha256": "da3024588128ae4da6a953c7b4c5be9a80ab1e13320ed6e0829c780525a9f17a",
+  "train_counts": {
+    "train": {
+      "images": 1605,
+      "classes": {
+        "0": 53,
+        "1": 84,
+        "2": 177,
+        "3": 20,
+        "4": 196,
+        "5": 1054,
+        "6": 21
+      },
+      "groups": 1133
+    }
+  },
+  "val_manifest_sha256": "e74dfcbbf791231125f6bc2c46aa5e7d84d69a0e663c99943b1589427648628c",
+  "val_counts": {
+    "val": {
+      "images": 733,
+      "classes": {
+        "0": 27,
+        "1": 34,
+        "2": 71,
+        "3": 7,
+        "4": 49,
+        "5": 536,
+        "6": 9
+      },
+      "groups": 636
+    }
+  }
+}

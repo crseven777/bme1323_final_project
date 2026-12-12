@@ -1,0 +1,66 @@
+{
+  "stages": {
+    "PCA_LogReg": {
+      "status": "completed",
+      "pid": 33326,
+      "process_exit_verified": true,
+      "started_at": "2026-12-08T21:12:42+0800",
+      "result_file": "outputs/main/PCA_LogReg_stage_summary.json",
+      "completed_at": "2026-12-08T21:12:45+0800",
+      "process_state": "exited",
+      "next_stage": "ResNet18",
+      "next_stage_status": "awaiting_user_start",
+      "process_exit_check": "outputs/main/stage1_checks.json"
+    },
+    "ResNet18": {
+      "status": "completed",
+      "pid": 11502,
+      "process_exit_verified": true,
+      "started_at": "2026-12-09T17:11:09+0800",
+      "process_state": "exited",
+      "completed_at": "2026-12-09T17:50:36+0800"
+    },
+    "DeiT-Tiny": {
+      "status": "completed",
+      "pid": 14663,
+      "process_exit_verified": true,
+      "started_at": "2026-12-09T17:56:14+0800",
+      "process_state": "exited",
+      "completed_at": "2026-12-09T18:43:47+0800"
+    },
+    "Swin-T": {
+      "status": "completed",
+      "pid": 18918,
+      "process_exit_verified": true,
+      "started_at": "2026-12-09T18:50:58+0800",
+      "process_state": "exited",
+      "completed_at": "2026-12-09T20:27:59+0800"
+    },
+    "ResNet18_50pct": {
+      "status": "completed",
+      "pid": 30076,
+      "process_exit_verified": true,
+      "started_at": "2026-12-09T20:32:32+0800",
+      "process_state": "exited",
+      "completed_at": "2026-12-09T20:36:18+0800"
+    },
+    "DeiT-Tiny_50pct": {
+      "status": "completed",
+      "pid": 31007,
+      "process_exit_verified": true,
+      "started_at": "2026-12-09T20:37:31+0800",
+      "process_state": "exited",
+      "completed_at": "2026-12-09T20:47:11+0800"
+    },
+    "test_statistics": {
+      "status": "completed",
+      "pid": 32178,
+      "process_exit_verified": true,
+      "process_state": "exited"
+    }
+  },
+  "automatic_next_stage": false,
+  "background_queue": false,
+  "test_started": true,
+  "updated_at": "2026-12-09T20:49:23+0800"
+}

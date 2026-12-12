@@ -1,0 +1,86 @@
+  Final Projects
+Criteria                                                                            Due Date       % of Grade
+Written Project Proposal Report: A summary of the progress you have
+                                                                                 23:59 on Dec 14      10%
+made (No more than 4 pages).
+Final Project Presentation: Showcase of research methods and results. (8
+                                                                                 14:59 on Dec 30      50%
+minutes for in-class oral presentation)
+Final Project Report: This will be in the form of a conference-style paper. It
+will summarize the research area, your methodology, experience, and              23:59 on Jan 9       40%
+contributions of your work.
+
+
+
+
+                                                                                                            119
+Project Proposals
+• Project Proposals are due Dec 14
+• No more than 4-page description of project
+• Sections to include
+   • Introduction
+   • Pilot Project
+   • Extended Project
+   • Timeline
+
+
+
+
+                                               120
+Part 1: Introduction
+• A brief description of the problem area that you will investigate and
+  your goals
+
+• A brief description of the problem’s significance
+
+
+
+
+                                                                          121
+Part 2: Pilot
+• Describe a small pilot project that you will complete before Dec 14
+  (this is when you will make your first oral presentation to the class on
+  the status of your project)
+
+• Experiment(s) to demonstrate the feasibility of your investigation
+
+
+
+
+                                                                         122
+Part 3: Extended Project
+• Provide a roadmap for the experiments and/or system development
+  that you will undertake to achieve your project goals
+
+• Describe the potential risks that could prevent you from achieving
+  your goals and how you intend to resolve the risks
+
+
+
+
+                                                                       123
+Part 4: Timeline
+• Outline the milestones of your project and when you expect to
+  achieve your milestones
+• This is not a contract! It’s an exercise to get you thinking about how
+  your project should be structured.
+• Your timeline can be a description in the text, table(s), or figure(s)
+
+
+
+
+                                                                           124
+Keep In Mind: Final Project
+• Your final project will be in the form of a research paper:
+   • Introduction
+   • Background (and Related Work)
+   • Methods
+   • Experiments
+   • Results
+   • Discussion
+   • Conclusions
+   • References
+• We will discuss this further after your mid-term proposal
+
+                                                                125
+

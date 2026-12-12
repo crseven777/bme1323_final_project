@@ -1,0 +1,130 @@
+SMOKE PASSED: ResNet18 cuda:0
+ResNet18 budget=full seed=0 epoch=1 head: val_F1=0.291697 best=0.291697 train=27.2s val=1.4s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=full seed=0 epoch=2 head: val_F1=0.291650 best=0.291697 train=27.1s val=1.4s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=full seed=0 epoch=3 finetune: val_F1=0.425764 best=0.425764 train=38.0s val=1.0s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~12.5 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=4 finetune: val_F1=0.604242 best=0.604242 train=37.0s val=1.0s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~11.7 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=5 finetune: val_F1=0.606225 best=0.606225 train=37.6s val=1.4s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~11.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=6 finetune: val_F1=0.600516 best=0.606225 train=36.0s val=1.0s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~10.3 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=7 finetune: val_F1=0.595188 best=0.606225 train=36.4s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~9.6 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=8 finetune: val_F1=0.644901 best=0.644901 train=37.6s val=1.2s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~9.0 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=9 finetune: val_F1=0.690256 best=0.690256 train=36.1s val=1.4s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~8.3 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=10 finetune: val_F1=0.668418 best=0.690256 train=36.9s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~7.7 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=11 finetune: val_F1=0.692437 best=0.692437 train=37.0s val=1.4s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~7.0 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=12 finetune: val_F1=0.707026 best=0.707026 train=36.5s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~6.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=13 finetune: val_F1=0.630754 best=0.707026 train=37.9s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~5.8 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=14 finetune: val_F1=0.716374 best=0.716374 train=37.1s val=1.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~5.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=15 finetune: val_F1=0.712789 best=0.716374 train=37.1s val=1.2s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~4.5 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=16 finetune: val_F1=0.690425 best=0.716374 train=37.3s val=1.2s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~3.8 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=17 finetune: val_F1=0.695534 best=0.716374 train=42.2s val=1.9s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~3.2 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=18 finetune: val_F1=0.703032 best=0.716374 train=74.0s val=1.5s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~2.7 min; early stopping may shorten it.
+ResNet18 budget=full seed=0 epoch=19 finetune: val_F1=0.686262 best=0.716374 train=40.0s val=1.5s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~2.1 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "ResNet18", "seed": 0, "metrics": [{"macro_f1": 0.6997412281926234, "accuracy": 0.8240109140518418, "balanced_accuracy": 0.6966765831498186, "macro_ovr_auc": 0.9756372697380788, "n": 733, "model": "ResNet18", "seed": 0, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7163741808477105, "accuracy": 0.85062893081761, "balanced_accuracy": 0.710850958650421, "macro_ovr_auc": 0.9795180908631543, "n": 636, "model": "ResNet18", "seed": 0, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 761.4024953480002}
+ResNet18 budget=full seed=1 epoch=1 head: val_F1=0.251922 best=0.251922 train=59.4s val=1.5s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=full seed=1 epoch=2 head: val_F1=0.373836 best=0.373836 train=30.1s val=1.4s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=full seed=1 epoch=3 finetune: val_F1=0.461246 best=0.461246 train=40.3s val=1.4s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~13.3 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=4 finetune: val_F1=0.590069 best=0.590069 train=41.7s val=1.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~12.8 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=5 finetune: val_F1=0.605396 best=0.605396 train=72.3s val=1.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~15.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=6 finetune: val_F1=0.634785 best=0.634785 train=39.8s val=1.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~13.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=7 finetune: val_F1=0.619531 best=0.634785 train=38.8s val=1.3s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~12.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=8 finetune: val_F1=0.614230 best=0.634785 train=38.3s val=1.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~11.0 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=9 finetune: val_F1=0.659297 best=0.659297 train=38.5s val=1.2s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~10.0 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=10 finetune: val_F1=0.677982 best=0.677982 train=39.4s val=1.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~9.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=11 finetune: val_F1=0.731284 best=0.731284 train=37.4s val=1.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~8.2 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=12 finetune: val_F1=0.699858 best=0.731284 train=40.6s val=1.3s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~7.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=13 finetune: val_F1=0.668595 best=0.731284 train=39.7s val=1.2s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~6.6 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=14 finetune: val_F1=0.616011 best=0.731284 train=40.2s val=1.3s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~5.9 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=15 finetune: val_F1=0.684086 best=0.731284 train=39.2s val=1.8s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~5.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=1 epoch=16 finetune: val_F1=0.679768 best=0.731284 train=41.6s val=1.2s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~4.4 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "ResNet18", "seed": 1, "metrics": [{"macro_f1": 0.7274664013650385, "accuracy": 0.8485675306957708, "balanced_accuracy": 0.7416664516259137, "macro_ovr_auc": 0.9731607379441846, "n": 733, "model": "ResNet18", "seed": 1, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7312843635254485, "accuracy": 0.8757861635220126, "balanced_accuracy": 0.7470722966007631, "macro_ovr_auc": 0.9783782050970781, "n": 636, "model": "ResNet18", "seed": 1, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 707.1937695360002}
+ResNet18 budget=full seed=2 epoch=1 head: val_F1=0.237395 best=0.237395 train=30.3s val=1.5s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=full seed=2 epoch=2 head: val_F1=0.299260 best=0.299260 train=29.1s val=1.7s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+ResNet18 budget=full seed=2 epoch=3 finetune: val_F1=0.537827 best=0.537827 train=38.1s val=1.3s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~12.6 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=4 finetune: val_F1=0.485169 best=0.537827 train=38.6s val=1.3s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~12.0 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=5 finetune: val_F1=0.631409 best=0.631409 train=38.6s val=1.4s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~11.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=6 finetune: val_F1=0.647207 best=0.647207 train=38.3s val=1.2s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~10.7 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=7 finetune: val_F1=0.645682 best=0.647207 train=38.3s val=1.3s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~10.0 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=8 finetune: val_F1=0.565985 best=0.647207 train=39.4s val=1.3s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~9.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=9 finetune: val_F1=0.594672 best=0.647207 train=40.4s val=1.2s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~8.8 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=10 finetune: val_F1=0.670727 best=0.670727 train=38.3s val=1.2s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~8.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=11 finetune: val_F1=0.653528 best=0.670727 train=39.9s val=1.4s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~7.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=12 finetune: val_F1=0.635000 best=0.670727 train=40.5s val=1.4s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~6.8 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=13 finetune: val_F1=0.656503 best=0.670727 train=39.8s val=1.2s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~6.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=14 finetune: val_F1=0.693400 best=0.693400 train=41.5s val=1.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~5.5 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=15 finetune: val_F1=0.683663 best=0.693400 train=41.3s val=1.5s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~4.8 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=16 finetune: val_F1=0.682522 best=0.693400 train=38.9s val=1.2s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~4.1 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=17 finetune: val_F1=0.723166 best=0.723166 train=39.4s val=1.3s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~3.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=18 finetune: val_F1=0.689996 best=0.723166 train=37.8s val=1.5s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~2.7 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=19 finetune: val_F1=0.694264 best=0.723166 train=37.5s val=2.0s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~2.0 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=20 finetune: val_F1=0.684367 best=0.723166 train=40.5s val=1.5s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~1.4 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=21 finetune: val_F1=0.700775 best=0.723166 train=41.1s val=1.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~0.7 min; early stopping may shorten it.
+ResNet18 budget=full seed=2 epoch=22 finetune: val_F1=0.702910 best=0.723166 train=42.1s val=1.5s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~0.0 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "ResNet18", "seed": 2, "metrics": [{"macro_f1": 0.7155764853692279, "accuracy": 0.8431105047748977, "balanced_accuracy": 0.7253131883636598, "macro_ovr_auc": 0.9753421705054084, "n": 733, "model": "ResNet18", "seed": 2, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7231662308219826, "accuracy": 0.8694968553459119, "balanced_accuracy": 0.730601428044585, "macro_ovr_auc": 0.9812000073616319, "n": 636, "model": "ResNet18", "seed": 2, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 890.7720943249997}
+| seed | epochs | best_epoch | macro_f1 | accuracy | balanced_accuracy | macro_ovr_auc |
+|---|---|---|---|---|---|---|
+| 0 | 19 | 14 | 0.71637 | 0.85063 | 0.71085 | 0.97952 |
+| 1 | 16 | 11 | 0.73128 | 0.87579 | 0.74707 | 0.97838 |
+| 2 | 22 | 17 | 0.72317 | 0.86950 | 0.73060 | 0.98120 |
+| mean | unavailable | unavailable | 0.72361 | 0.86530 | 0.72951 | 0.97970 |
+| SD (ddof=1) | unavailable | unavailable | 0.00746 | 0.01309 | 0.01814 | 0.00142 |
+NEXT STAGE (NOT STARTED): {"next_stage": "DeiT-Tiny", "available": false, "reason": "No full CUDA epoch measured for the next model. M4 timings are not converted by an assumed GPU multiplier."}
+Requested command finished. No next model was started or queued.
+{"stage": "ResNet18", "verified_seeds": [0, 1, 2], "completed": true, "next_stage_started": false, "process_exit_checked": true}
+Requested command finished. No next model was started or queued.
+This model stage has finished and exited. No next model was started.

@@ -1,0 +1,25 @@
+{
+  "skipped_seed_microbatch_conflict": {
+    "passed": true,
+    "caught_api": true,
+    "caught_cli": true,
+    "forbidden_calls": 0
+  },
+  "test_authorization_and_unfinished_stage_guard": {
+    "passed": true,
+    "no_auth_blocked": true,
+    "unfinished_blocked": true
+  },
+  "post_test_lock_blocks_train_and_archive": {
+    "passed": true,
+    "gate_blocked": true,
+    "archive_blocked": true
+  },
+  "platform_dir_separation": {
+    "passed": true,
+    "subdirs_present": [
+      "ubuntu"
+    ],
+    "platform_output_returns_ubuntu_on_linux": true
+  }
+}

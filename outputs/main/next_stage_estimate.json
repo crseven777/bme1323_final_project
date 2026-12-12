@@ -1,0 +1,44 @@
+{
+  "next_stage": "ResNet18",
+  "status": "awaiting_user_start",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "basis": "ResNet18 Pilot phase-specific measured times; scale training by 8055/1605; same validation; overhead from Pilot wall residual; include cached weight load per seed",
+  "full_train_images": 8055,
+  "pilot_train_images": 1605,
+  "train_image_ratio": 5.018691588785047,
+  "measured_head_epoch_train_s": 5.006567146003363,
+  "measured_finetune_epoch_train_s": 13.79075788865642,
+  "measured_validation_epoch_s": 1.859074183588382,
+  "measured_other_overhead_per_epoch_s": 0.19211074981722048,
+  "measured_cached_load_s": 2.030498208012432,
+  "head_epochs": 2,
+  "max_finetune_epochs": 20,
+  "single_seed_max_epoch_budget_s": 1481.6406119670253,
+  "three_seed_max_epoch_budget_s": 4444.921835901076,
+  "single_seed_planning_reserve_30_to_60pct_s": [
+    1926.132795557133,
+    2370.6249791472405
+  ],
+  "three_seed_planning_reserve_30_to_60pct_s": [
+    5778.398386671399,
+    7111.874937441721
+  ],
+  "measured_finetune_epoch_train_range_s": [
+    13.146044249995612,
+    14.298832624976058
+  ],
+  "uncertainty": "Early stopping can shorten runs; fanless sustained thermals, filesystem cost and other workloads can slow runs. Reserve is a planning assumption, not a confidence interval or guaranteed runtime.",
+  "excluded": [
+    "new implementation/preflight checks",
+    "new downloads",
+    "test evaluation",
+    "bootstrap",
+    "final report"
+  ],
+  "pilot_history_sha256": "f8e49217d28133877ed3131294ec72d9fa1e748ea24c55bac8e95995c1474e3b",
+  "pilot_runtime_sha256": "88e22034c5c9b4c6beb700b65597d28592901e60602da4f68f3c27f7dc33a4c6"
+}

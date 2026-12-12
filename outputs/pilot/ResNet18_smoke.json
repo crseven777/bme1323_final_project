@@ -1,0 +1,86 @@
+{
+  "model": "ResNet18",
+  "model_id": "resnet18.tv_in1k",
+  "device": "mps",
+  "microbatch": 16,
+  "load_download_s": 1.1349717089906335,
+  "input_shape": [
+    16,
+    3,
+    224,
+    224
+  ],
+  "output_shape": [
+    16,
+    7
+  ],
+  "total_parameters": 11180103,
+  "pretrained_config": {
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "hf_hub_id": "timm/resnet18.tv_in1k",
+    "architecture": "resnet18",
+    "tag": "tv_in1k",
+    "custom_load": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "fixed_input_size": false,
+    "interpolation": "bilinear",
+    "crop_pct": 0.875,
+    "crop_mode": "center",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "num_classes": 1000,
+    "pool_size": [
+      7,
+      7
+    ],
+    "first_conv": "conv1",
+    "classifier": "fc",
+    "license": "bsd-3-clause",
+    "origin_url": "https://github.com/pytorch/vision"
+  },
+  "stages": [
+    {
+      "train_loss": 1.9240643277449578,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "mps_current_allocated_peak_bytes": 54413824,
+      "mps_driver_allocated_peak_bytes": 1175175168,
+      "stage": "head",
+      "seconds": 2.556226707994938,
+      "head_updated": true,
+      "backbone_updated": false,
+      "trainable_parameters": 3591
+    },
+    {
+      "train_loss": 1.8240021262335737,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "mps_current_allocated_peak_bytes": 102220800,
+      "mps_driver_allocated_peak_bytes": 1195540480,
+      "stage": "finetune",
+      "seconds": 2.5726763750135433,
+      "head_updated": true,
+      "backbone_updated": true,
+      "trainable_parameters": 11180103
+    }
+  ],
+  "checkpoint_restore_passed": true,
+  "checkpoint_sha256": "525f8f0e65d50939a006b9c904531ee8f7db05c849e874e8b57682364ea6250f",
+  "peak_sampled_rss_bytes": 694468608,
+  "peak_sampled_system_used_bytes": 7853522944,
+  "peak_sampled_swap_used_bytes": 0,
+  "minimum_sampled_available_bytes": 4204969984,
+  "memory_sampling_interval_s": 1
+}

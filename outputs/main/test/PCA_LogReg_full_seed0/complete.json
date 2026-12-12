@@ -1,0 +1,16 @@
+{
+  "test_lock_sha256": "4a58c040bb19a9a9f47c3b4d488e121fccd06c57d08c8887c5fda4a664f66d32",
+  "model": "PCA_LogReg",
+  "seed": 0,
+  "budget": "full",
+  "test_inference_and_load_s": 0.5260689240003558,
+  "device": "cpu",
+  "artifacts": {
+    "outputs/main/test/PCA_LogReg_full_seed0/test_image_confusion.json": "1106794cde95cffb424199a6dc3a3006eb04c451b1ea16f2dd22c9e5c23059bd",
+    "outputs/main/test/PCA_LogReg_full_seed0/test_metrics.csv": "d80c53e7792604a78a90224991bdd54c70c175e5854e715bc2731db0d24a8031",
+    "outputs/main/test/PCA_LogReg_full_seed0/test_image.csv": "75283953118d5964e3fb728ee92ccaf52bb932798fc698c93a15c020c838a850",
+    "outputs/main/test/PCA_LogReg_full_seed0/test_class_metrics.csv": "8992995fc910ee4b86ce5e69e770f6f0c956b91532c85708908fa3e78e0c0767",
+    "outputs/main/test/PCA_LogReg_full_seed0/test_lesion_confusion.json": "aa5c1013a85a2efd7a155808411f2ffdfa001618ba154b4cdc28f18d603b68bb",
+    "outputs/main/test/PCA_LogReg_full_seed0/test_lesion.csv": "38fdf8451cb64fec1030d13ee56a422bbf53259b73cca311d0764e0999bff783"
+  }
+}

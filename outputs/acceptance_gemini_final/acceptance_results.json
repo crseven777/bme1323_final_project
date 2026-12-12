@@ -1,0 +1,181 @@
+{
+  "audit_metadata": {
+    "audit_date": "2026-12-10",
+    "project_root": "/home/wll/bme1323/dermamnist_benchmark",
+    "output_dir": "/home/wll/bme1323/dermamnist_benchmark/outputs/acceptance_gemini_final",
+    "mode": "read_only_independent_verification",
+    "environment": {
+      "python": "3.12.16 (.conda-ubuntu)",
+      "torch": "2.9.1+cu126",
+      "cuda_available": true
+    },
+    "commands_executed": [
+      {
+        "command": ".conda-ubuntu/bin/python outputs/acceptance_gemini_final/verify_all.py",
+        "exit_code": 0,
+        "output_file": "outputs/acceptance_gemini_final/verify_all_output.json"
+      },
+      {
+        "command": ".conda-ubuntu/bin/python outputs/acceptance_gemini_final/verify_section_e.py",
+        "exit_code": 0,
+        "output_file": "outputs/acceptance_gemini_final/verify_section_e_output.json"
+      },
+      {
+        "command": ".conda-ubuntu/bin/python -m pytest tests/test_formal.py -v -o cache_dir=/tmp/pytest_cache_derma -k \"not test_no_test_without_explicit_authorization_and_completed_stages and not test_skipped_seed_microbatch_conflict_is_rejected_before_any_compute\"",
+        "exit_code": 0,
+        "summary": "20 passed, 2 deselected in 8.56s"
+      },
+      {
+        "command": "bash -n scripts/setup_ubuntu.sh && bash -n scripts/run_stage.sh && bash -n scripts/run_test.sh",
+        "exit_code": 0,
+        "summary": "ALL_BASH_SYNTAX_OK"
+      }
+    ],
+    "not_verified_scope": [
+      "No retraining, no PCA refitting, no real test inference re-execution, no report regeneration (by operational boundary).",
+      "Original course PDF bme1323_fall2026_lecture14.pdf is absent from workspace; only extracted text excerpts outputs/audit/course_requirements_119-125.txt and course_requirements_131.txt were inspected.",
+      "checkpoints/pilot/ is empty on this Ubuntu host (excluded from transfer bundle); pilot checkpoint exclusion was verified via training histories (11-22 epochs, full/half manifests) and unique formal checkpoint hashes rather than direct binary comparison against Mac pilot checkpoints.",
+      "Cryptographic/external-authority proof that no earlier test evaluation was run and deleted prior to test_checkpoint_lock.json is not possible from local writable filesystem artifacts alone."
+    ]
+  },
+  "verdicts": {
+    "code_and_engineering_pipeline": {
+      "status": "通过",
+      "summary": "7-stage pipeline complete, all v2 defensive fixes verified by code review + 20 safe pytest tests + 4 isolated regression checks in /tmp; only minor post-completion test assumption and missing test_statistics timestamps noted."
+    },
+    "formal_training_and_final_test_evidence": {
+      "status": "通过",
+      "caveat": "Local hash chain, CUDA runtime/memory/smoke records, 11 replayed training histories, and auxiliary timestamps are 100% self-consistent; however, local filesystem artifacts alone cannot cryptographically prove absence of a deleted prior test attempt.",
+      "summary": "PCA (9 candidates, Mac CPU + Ubuntu portability check), 9 full deep runs + 2 half-budget runs on RTX 4060 Laptop GPU (CUDA 12.6, FP32, AMP=False, TF32=False), and locked 12-run test evaluation all verified."
+    },
+    "data_isolation_metrics_and_statistics": {
+      "status": "通过",
+      "summary": "Native 224x224 official NPZ verified (not upscaled 28x28); 10,015-row metadata join, Union-Find deduplication, and train>val>test priority replayed 100% identically with 0 lesion overlaps; 50% subset replayed identically; all 24 test metrics, 168 per-class rows, 24 confusion matrices, seed means/SDs (ddof=1), and 2,000-repeat paired stratified bootstrap draws/CIs independently recomputed within <=2.98e-16 (and 9.0e-8 float32->float64 mean aggregation precision)."
+    },
+    "course_delivery_readiness": {
+      "status": "不通过",
+      "sub_verdicts": {
+        "experimental_engineering_completion": "通过",
+        "final_paper_and_presentation_materials": "不通过"
+      },
+      "missing_deliverables": [
+        "Conference-style Final Project Report (40% grade): missing full paper sections (Introduction, Background & Related Work, Methods, Experiments, Results, Discussion, Conclusions, References).",
+        "8-minute Final Project Presentation slides & script (50% grade): none present in workspace.",
+        "Written Project Proposal <=4 pages (10% grade): only pilot_proposal_summary_en.md exists, no formatted proposal document.",
+        "Minor polish before paper/slides: fix label overlap in 07_performance_cost.png, update outdated status text in README.md and UBUNTU_RUNBOOK_zh.md, clarify PCA search vs single-fit vs inference timing breakdown."
+      ]
+    }
+  },
+  "key_numerical_verification": {
+    "lesion_macro_f1_mean_full": {
+      "PCA_LogReg": 0.3499992568375741,
+      "ResNet18": 0.7620188499016308,
+      "DeiT-Tiny": 0.7810582785069831,
+      "Swin-T": 0.8109275999153395
+    },
+    "primary_effect_DeiT_minus_ResNet18": {
+      "estimate": 0.019039428605352238,
+      "ci_95_seed0": [-0.02030474578737397, 0.05894615033784621],
+      "ci_95_alt_seed2026": [-0.02101841993680503, 0.05940142449757199],
+      "includes_zero": true
+    },
+    "robustness_seed0": {
+      "delta100": {"estimate": -0.012144381363429657, "ci_95": [-0.06478695055890527, 0.03844118520903702]},
+      "delta50": {"estimate": 0.14664130931920227, "ci_95": [0.07855702145650957, 0.2102349146419714]},
+      "delta50_minus_delta100": {"estimate": 0.15878569068263193, "ci_95": [0.06832207706314107, 0.2458587901465975]}
+    },
+    "max_recomputation_errors": {
+      "lesion_prob_aggregation_float32_vs_float64": 9.000000011916143e-08,
+      "final_metrics_csv": 1.1102230246251565e-16,
+      "final_class_metrics_csv": 1.1102230246251565e-16,
+      "final_metrics_summary_csv": 1.6132928326584306e-16,
+      "main_result_table_csv": 5.551115123125783e-17,
+      "bootstrap_point_estimates": 8.326672684688674e-17,
+      "bootstrap_ci_bounds": 1.8735013540549517e-16,
+      "bootstrap_raw_draws_npz": 2.983724378680108e-16,
+      "tolerance": 1e-12
+    }
+  },
+  "issues": {
+    "scientific_validity_or_result_correctness": [],
+    "runtime_recovery_or_reproducibility": [
+      {
+        "id": "RUN-1",
+        "severity": "低",
+        "location": "tests/test_formal.py:153-160, 272",
+        "summary": "Post-completion test suite assumption failure and lock-file touch",
+        "trigger": "Running full `pytest tests/test_formal.py` after test evaluation has completed",
+        "evidence": "Line 155 asserts `not (runtime.MAIN/'test_checkpoint_lock.json').exists()` against real outputs/main; line 272 invokes `run_main.main` which opens real `outputs/main/.execution.lock`.",
+        "impact": "Full pytest fails after formal test completion even though the code is correct; does not affect experimental results.",
+        "minimal_fix": "Monkeypatch `runtime.MAIN` / `evaluation.MAIN` and `run_main.exclusive` to `tmp_path` inside both tests.",
+        "rework_type": "仅修改测试代码（无需重训/重推理/重算统计）"
+      },
+      {
+        "id": "RUN-2",
+        "severity": "低",
+        "location": "src/formal_evaluation.py:97, 143; outputs/main/stage_status.json:55-60",
+        "summary": "Missing started_at and completed_at timestamps for test_statistics in stage_status.json",
+        "trigger": "Normal completion of `run_main.py test --authorize-test`",
+        "evidence": "stage_status.json records started_at/completed_at for all 6 training stages, but omits them for test_statistics.",
+        "impact": "Minor auditability inconsistency; timestamps remain available via environment_*.json and file mtimes.",
+        "minimal_fix": "Pass `started_at=now()` at line 97 and `completed_at=now()` at line 143 in `src/formal_evaluation.py` for future runs.",
+        "rework_type": "可选代码微调（无需重跑已完成的测试）"
+      }
+    ],
+    "reports_figures_or_delivery_completeness": [
+      {
+        "id": "DEL-1",
+        "severity": "高（针对课程最终提交）",
+        "location": "工作区整体（缺少论文与展示文件）",
+        "summary": "缺少课程最终交付所需的会议论文格式报告、8 分钟展示幻灯片及正式 Proposal 文档",
+        "trigger": "直接以当前目录提交课程最终作业",
+        "evidence": "全目录检索无 `.pptx`/`.tex`/`.docx`/论文/幻灯片文件；`main_report_zh.md` 仅 56 行，`experiment_summary_en.md` 约 260 词，缺少 Related Work、完整 Methods/Discussion/References。",
+        "impact": "按课程摘录（展示 50% + 论文 40% + Proposal 10%），仅凭当前实验汇总无法完成课程提交。",
+        "minimal_fix": "基于已通过验收的数据、表格和图表撰写最终会议论文与 8 分钟展示 PPT。",
+        "rework_type": "仅撰写/补充交付文稿与幻灯片（无需重训/重推理/重算统计）"
+      },
+      {
+        "id": "DEL-2",
+        "severity": "中",
+        "location": "outputs/main/figures/final/07_performance_cost.png; src/formal_reports.py:224-230",
+        "summary": "图 7 中 ResNet18 (CUDA) 标签文字直接遮挡 DeiT-Tiny (CUDA) 数据点，且 x 轴显示负时间刻度",
+        "trigger": "默认 `xytext=(4,5)` 与 `ax.margins(.25)` 绘制性能-成本散点图",
+        "evidence": "人工目视检查 `07_performance_cost.png`：ResNet18 (13.1 min, 0.762) 向右上方标注的 `ResNet18 (CUDA)` 横穿 DeiT-Tiny (15.8 min, 0.781) 绿色圆点；x 轴左侧延伸至约 -7 分钟。",
+        "impact": "影响论文/PPT 图表可读性与专业度。",
+        "minimal_fix": "为 ResNet18 与 DeiT-Tiny 设置错开注释偏移（如 ResNet18 置左下方），并将 `ax.set_xlim(left=-1)` 或 `0` 起点配合理右侧留白；可通过 `run_main.py report --final` 仅重绘图表。",
+        "rework_type": "仅修改绘图/文稿（无需重训/重推理/重算统计）"
+      },
+      {
+        "id": "DEL-3",
+        "severity": "中",
+        "location": "README.md:5, 78, 80, 93; UBUNTU_RUNBOOK_zh.md:3",
+        "summary": "顶层文档仍声明深度训练、50% 稳健性及 test 尚未执行，与已完成状态矛盾",
+        "trigger": "阅读 README.md 或 UBUNTU_RUNBOOK_zh.md 了解项目现状",
+        "evidence": "README.md:5 写 'the CUDA training stages await execution on Ubuntu'；UBUNTU_RUNBOOK_zh.md:3 写 '深度主实验、50% 稳健性及 test 当前均未执行'；而 stage_status.json 与产物显示全部 7 阶段已完成。",
+        "impact": "审阅者或教师阅读顶层文档时会产生状态混淆。",
+        "minimal_fix": "更新 README.md 与 UBUNTU_RUNBOOK_zh.md 顶部状态说明，明确全部 7 阶段已在 Ubuntu RTX 4060 完成并指向最终产物。",
+        "rework_type": "仅修改文稿（无需重训/重推理/重算统计）"
+      },
+      {
+        "id": "DEL-4",
+        "severity": "低",
+        "location": "outputs/main/main_report_zh.md:12, 41, 54; outputs/main/final_runtime.csv:2",
+        "summary": "最终报告与 final_runtime.csv 未清晰拆分 PCA 的搜索总成本、最佳候选拟合、重载检查与测试推理耗时，且缺少参数量与测试推理耗时汇总列",
+        "trigger": "审阅成本表对比 PCA 与深度模型开销",
+        "evidence": "PCA 行 `training_wall_s=2.37749` 实际为 9 组网格搜索+共享 PCA+预处理总耗时（`training_selection_wall_s`），而 `final_runtime.csv` 中 PCA 行的 `timing_scope` 与其余列为空；各模型测试推理耗时仅存于 `test/*/complete.json`（PCA 0.526s, ResNet18 2.27-3.04s, DeiT-Tiny 2.90-3.27s, Swin-T 6.67-6.93s），未汇总进最终报告。",
+        "impact": "成本口径不够一目了然，论文撰写时需回查 `PCA_LogReg_stage_summary.json`、`pca_search.csv` 和 `complete.json`。",
+        "minimal_fix": "在最终论文/报告的成本表中补充参数量、测试推理耗时，并明确脚注 PCA 2.38s 为 9 组搜索总耗时（单候选最佳拟合 0.027s，重载核验 1.013s，测试推理 0.526s）。",
+        "rework_type": "仅修改文稿/报告模板（无需重训/重推理/重算统计）"
+      }
+    ],
+    "optional_improvements": [
+      {
+        "id": "OPT-1",
+        "severity": "可选",
+        "location": "outputs/main/figures/final/03_test_performance.png, 04_paired_effects.png, 05_confusion_seed0.png, 06_per_class.png",
+        "summary": "图表标注精修建议",
+        "details": "图 3 补充 `n=1,149 lesions` 与 `95% CI` 说明；图 4 去掉 y 轴下划线并用视觉样式区分主比较与次要比较；图 5 增加总标题注明 `Test lesion counts (n=1,149), row-normalized color`；图 6 离散类别建议改用分组柱状图或点图并注明各测试类病灶支持数（如 `df n=8`）及 PCA 为单种子。"
+      }
+    ]
+  }
+}

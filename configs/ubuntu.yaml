@@ -1,0 +1,13 @@
+device_index: 0
+expected_device_name_contains: RTX 4060
+precision: float32
+amp: false
+tf32: false
+matmul_precision: highest
+cudnn_benchmark: false
+deterministic_algorithms: true
+cublas_workspace_config: :4096:8
+pin_memory: true
+num_workers: 0
+optimizer_foreach: false
+require_linux_for_formal_training: true

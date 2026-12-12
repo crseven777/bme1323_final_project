@@ -1,0 +1,12 @@
+{
+  "manifest_hashes_and_disjoint_image_ids": true,
+  "all_7_classes": true,
+  "lesion_group_disjoint": true,
+  "incomplete_accumulation_matches_full_weighted_CE_gradient": true,
+  "probability_auc_and_fixed_7class_metrics": true,
+  "all_saved_predictions_use_identical_validation_rows_and_valid_probabilities": true,
+  "completed_checkpoint_restore_scores": true,
+  "complete_epochs_and_final_accumulation_window_counts": true,
+  "resnet_BN_running_statistics_equal_pretrained_weights": true,
+  "pca_independent_nonBLAS_float64_validation_pipeline": true
+}

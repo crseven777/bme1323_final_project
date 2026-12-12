@@ -1,0 +1,8 @@
+{
+  "projection_max_abs_error": 0.00032542546456681976,
+  "probability_max_abs_error": 1.0932345440695102e-05,
+  "all_validation_predictions_identical": true,
+  "all_parameters_finite": true,
+  "warning": "M4 NumPy/Accelerate matmul FPE warnings occurred; selected validation pipeline independently reproduced using float64 non-BLAS einsum.",
+  "related_issue": "https://github.com/numpy/numpy/issues/28687"
+}

@@ -1,0 +1,11 @@
+{
+  "test_lock_sha256": "4a58c040bb19a9a9f47c3b4d488e121fccd06c57d08c8887c5fda4a664f66d32",
+  "repeats": 2000,
+  "seed": 0,
+  "unit": "corrected lesion group",
+  "resampling": "Within true class, with replacement; identical lesion samples across all models and seeds",
+  "primary_effect": "Mean of three corresponding DeiT-Tiny minus ResNet18 seed differences",
+  "interval": "2.5% and 97.5% percentiles; conditional on trained models; seed variability reported separately",
+  "image_level_CI": "not computed; image-level point metrics auxiliary",
+  "robustness": "50% and 100% comparisons use seed=0 only; same resampled test lesions"
+}

@@ -1,0 +1,77 @@
+experiment: main
+analysis_unit: corrected_lesion_group
+primary_comparison: DeiT-Tiny minus ResNet18
+selection_metric: validation_lesion_macro_f1
+seeds: [0, 1, 2]
+input_size: 224
+mean: [0.485, 0.456, 0.406]
+std: [0.229, 0.224, 0.225]
+rotation_degrees: 15
+precision: float32
+num_workers: 0
+effective_batch: 32
+head_epochs: 2
+finetune_epochs: 20
+head_lr: 0.001
+backbone_lr: 0.00003
+finetune_head_lr: 0.0003
+weight_decay: 0.0001
+scheduler:
+  name: cosine
+  formula: lr(j) = initial_lr * (1 + cos(pi * (j-1) / 20)) / 2, j=1..20
+  step: after each completed finetuning epoch; no head-stage scheduler
+  eta_min: 0.0
+early_stopping:
+  patience: 5
+  min_delta: 0.0
+  monitor: validation_lesion_macro_f1
+  applies_to: finetune_only
+  rule: compare to best across both stages; reset bad_epochs at finetune entry; strict improvement resets counter; ties count as nonimprovement
+checkpoint_tie_break: earlier_epoch
+resnet_bn_running_statistics: fixed
+pca:
+  seed: 0
+  image_size: 64
+  interpolation: bilinear
+  pixel_scaling: divide_uint8_by_255
+  dtype: float32
+  dimensions: [32, 64, 128]
+  C: [0.1, 1.0, 10.0]
+  solver: randomized
+  classifier: L2 multinomial logistic regression
+  logistic_solver: lbfgs
+  max_iter: 3000
+  tol: 0.00001
+  cpu_threads: 4
+  tie_break: lower_dimension_then_lower_C
+  class_weight: N/(7*n_c), full cleaned training images only
+  incomplete_search_resume: reuse completed shared PCA and each validated candidate; never reuse Pilot fits
+models:
+  ResNet18:
+    id: resnet18.tv_in1k
+    microbatch: 16
+  DeiT-Tiny:
+    id: deit_tiny_patch16_224.fb_in1k
+    microbatch: 8
+  Swin-T:
+    id: swin_tiny_patch4_window7_224.ms_in1k
+    microbatch: 4
+robustness:
+  fraction: 0.5
+  seed: 0
+  sampling_unit: corrected_lesion_group
+  stratified: true
+  models: [ResNet18, DeiT-Tiny]
+bootstrap:
+  repeats: 2000
+  seed: 0
+  unit: corrected_lesion_group
+  stratified: true
+  paired_across_models_and_seeds: true
+test_evaluation:
+  requires_explicit_user_start: true
+  allowed_after: all main and robustness checkpoints locked
+execution:
+  one_model_stage_per_invocation: true
+  automatic_next_stage: false
+  background_queue: false

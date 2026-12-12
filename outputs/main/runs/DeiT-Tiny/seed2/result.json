@@ -1,0 +1,146 @@
+{
+  "status": "completed",
+  "model": "DeiT-Tiny",
+  "seed": 2,
+  "budget": "full",
+  "identity": {
+    "identity_schema": 2,
+    "protocol_sha256": "199dffca481305e9abc059e1a4e9c65d54915a7dc60109dfe81ca5daa9e7a4a0",
+    "code_sha256": {
+      "run_main.py": "51a4c064500f287413605bcfac52fcb8d156c8dfdf522b569933c12831e0f191",
+      "configs/ubuntu.yaml": "621f116da686ac6dca8b63c2bc84ef969f7dc17203ea6421b743cac31f6b254e",
+      "configs/main.yaml": "434bb54a45cc268c08130d0cb86b6e59ba04e6fceca3d31a47bd969978fb3ed1",
+      "configs/pretrained_revisions.json": "817dfd8abbcb7cb5d67aadcf3a4a5c8c19755458295bbe2c0aaf1746372e00ba",
+      "src/formal_runtime.py": "c45ce447abb090e5340b6d544ecc7c0fd3b238c74a67d0f692d747a7d4a6b83b",
+      "src/formal_training.py": "6dbc129746416e81b8922524580d55cb873e815b54df775999d9bf0d18b94991",
+      "src/formal_data.py": "a09efc4c937696b152cf0c824b3ee3eee74112f23ef65d53ca7c4d3ca2fb3212",
+      "src/metrics.py": "1d4828bc6d3fba5592490ff1d1bcf88cf3211557aab9824fd56b2a2a4fbe60c3",
+      "src/common.py": "4edbfb5a6fac402a5b50e98549d9b4c3136d8bf492fbcda9fff44e8c51c5998d"
+    },
+    "model": "DeiT-Tiny",
+    "seed": 2,
+    "budget": "full",
+    "microbatch": 8,
+    "effective_batch": 32,
+    "profile": {
+      "device_index": 0,
+      "expected_device_name_contains": "RTX 4060",
+      "precision": "float32",
+      "amp": false,
+      "tf32": false,
+      "matmul_precision": "highest",
+      "cudnn_benchmark": false,
+      "deterministic_algorithms": true,
+      "cublas_workspace_config": ":4096:8",
+      "pin_memory": true,
+      "num_workers": 0,
+      "optimizer_foreach": false,
+      "require_linux_for_formal_training": true
+    },
+    "train_sha256": "ccb29e7c75cd91fa7f58d8dd31847a515789639285f8518ef09dde5c02f0cf35",
+    "val_sha256": "e74dfcbbf791231125f6bc2c46aa5e7d84d69a0e663c99943b1589427648628c",
+    "versions": {
+      "torch": "2.9.1+cu126",
+      "torchvision": "0.24.1+cu126",
+      "timm": "1.0.22",
+      "medmnist": "3.0.2",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "pandas": "2.3.3",
+      "pillow": "12.0.0",
+      "psutil": "7.1.3",
+      "safetensors": "0.8.0",
+      "huggingface_hub": "2.6.0"
+    },
+    "cuda_build": "12.6",
+    "device": {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "index": 0,
+      "total_memory_bytes": 8184725504,
+      "capability": [
+        8,
+        9
+      ]
+    },
+    "python_major_minor": [
+      3,
+      12
+    ]
+  },
+  "best_epoch": 21,
+  "epochs": 22,
+  "best_validation_macro_f1": 0.775611473603672,
+  "metrics": [
+    {
+      "macro_f1": 0.7415375641741174,
+      "accuracy": 0.869031377899045,
+      "balanced_accuracy": 0.7475147915090972,
+      "macro_ovr_auc": 0.9769246349388782,
+      "n": 733,
+      "model": "DeiT-Tiny",
+      "seed": 2,
+      "budget": "full",
+      "split": "validation",
+      "unit": "image"
+    },
+    {
+      "macro_f1": 0.775611473603672,
+      "accuracy": 0.8946540880503144,
+      "balanced_accuracy": 0.7871291322690356,
+      "macro_ovr_auc": 0.9814792035213146,
+      "n": 636,
+      "model": "DeiT-Tiny",
+      "seed": 2,
+      "budget": "full",
+      "split": "validation",
+      "unit": "lesion"
+    }
+  ],
+  "best_checkpoint": "checkpoints/main/DeiT-Tiny/seed2/best.pt",
+  "last_checkpoint": "checkpoints/main/DeiT-Tiny/seed2/last.pt",
+  "checkpoint_restore_passed": true,
+  "BN_statistics_fixed": false,
+  "last_backbone_updated": true,
+  "selected_backbone_updated": true,
+  "runtime": {
+    "model": "DeiT-Tiny",
+    "seed": 2,
+    "budget": "full",
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "training_driver_versions": [
+      "580.196.07"
+    ],
+    "load_pretrained_s": 0.12405346699961228,
+    "training_wall_s": 1182.4375280969998,
+    "final_restore_validation_s": 1.908590715000173,
+    "timing_scope": "active train/validation/checkpoint wall time, excludes pretrained load, interruptions and final restore check; a crash may lose uncommitted current-epoch time",
+    "total_parameters": 5525767,
+    "trainable_parameters_head": 1351,
+    "trainable_parameters_finetune": 5525767,
+    "microbatch": 8,
+    "gradient_accumulation": 4,
+    "train_images": 8055,
+    "epochs": 22,
+    "best_epoch": 21,
+    "cuda_peak_allocated_bytes": 408339456,
+    "cuda_peak_reserved_bytes": 432013312,
+    "peak_sampled_rss_bytes": 2967535616,
+    "peak_sampled_system_used_bytes": 8228159488,
+    "peak_sampled_swap_used_bytes": 0,
+    "minimum_sampled_available_bytes": 25146228736,
+    "memory_sampling_interval_s": 1
+  },
+  "artifacts": {
+    "checkpoints/main/DeiT-Tiny/seed2/best.pt": "9f3d5995553167fae853afb61265dadb387dcaca42e97cc1a7552e5e2284888c",
+    "checkpoints/main/DeiT-Tiny/seed2/last.pt": "42966a6b12ae848ee3919bff726882a0c3701621e858bcb36fd95aa83d8c6100",
+    "outputs/main/runs/DeiT-Tiny/seed2/execution_lock.json": "9d35d7782dd5d8065b2039a105b7e6bc04a660b568fa1523106c4251389a6361",
+    "outputs/main/runs/DeiT-Tiny/seed2/training_history.csv": "4f0b3c5de05c77c45c7c9d0b90faa2c2e72c22f30701a745e8a91a2437cebced",
+    "outputs/main/runs/DeiT-Tiny/seed2/runtime.json": "ad30de9e81f6874c8c7a39e25f5ffbcbb72dfa4a5bf2cdcb32f93212ae5a3f31",
+    "outputs/main/runs/DeiT-Tiny/seed2/validation_image.csv": "436cdc67b568d742a3841ac51cfba5fe6e970dd560afb213def68ac9e0122d08",
+    "outputs/main/runs/DeiT-Tiny/seed2/validation_lesion.csv": "6f056ccde8d84284455adcb7ba72169235794d7e8545df964ea391f167965862",
+    "outputs/main/runs/DeiT-Tiny/seed2/validation_metrics.csv": "6d36f9d64ca63153084d38f161f9432329b9d45cb2d9e001467fc495671f8b22",
+    "outputs/main/runs/DeiT-Tiny/seed2/validation_class_metrics.csv": "78043ac854ded16f6da1bbbc0982514f738ca0889f1b30dc692f920686eacc17"
+  }
+}

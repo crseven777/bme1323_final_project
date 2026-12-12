@@ -1,0 +1,10 @@
+{
+  "dimension": 32,
+  "C": 0.1,
+  "macro_f1": 0.29635148191256777,
+  "pca_fitted_rows": 1605,
+  "scaler_fitted_rows": 1605,
+  "classifier_fitted_rows": 1605,
+  "checkpoint_sha256": "9b914c68fd67e71208cf082d5740e12f13732a42ab75e35b2e7affa834b255f3",
+  "restore_passed": true
+}

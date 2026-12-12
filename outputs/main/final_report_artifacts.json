@@ -1,0 +1,21 @@
+{
+  "test_lock_sha256": "4a58c040bb19a9a9f47c3b4d488e121fccd06c57d08c8887c5fda4a664f66d32",
+  "report_source_sha256": {
+    "src/formal_reports.py": "c48f4c8d044f9dc618efaa7e9653b9f4bdaff18800f794b0841fd5183b19ce00"
+  },
+  "files": {
+    "outputs/main/main_report_zh.md": "66fca21df16b161bd2ab70a52cd25c66817da7d557b4cd8744c478f16e4ec093",
+    "outputs/main/experiment_summary_en.md": "90e7a430db89f1913c346129c11f8c332d52b9f38917350eba0a8e74920d7487",
+    "outputs/main/main_result_table.csv": "31d3a726a4faa72087bfc1f5cee36e4dbc77041fae479cfc5943460f36f8d38b",
+    "outputs/main/final_metrics.csv": "c32a8a2c96f4618e888a6584817de5ea613a0d89328398704b5173dc257f965d",
+    "outputs/main/final_class_metrics.csv": "44a89810b1ee0f95883ef2e9b53d02e07c93fde96d7212d0dbcf475b2cc640ee",
+    "outputs/main/figures/final/01_class_distribution.png": "50e5401878f9c84f56e13834ff0052f163a40f7db1d41be13f55906d0a7fe975",
+    "outputs/main/figures/final/08_label_budget.png": "9f2debfba449b3d2e538d13f6bb7900e86593f0fe13d752dcba1534501ab66c1",
+    "outputs/main/figures/final/03_test_performance.png": "efc84b04bc78d00f50259c25e402bc8174425a0713dfb59683e52b617cffffe9",
+    "outputs/main/figures/final/05_confusion_seed0.png": "ca59824f27b1ab19dcba23317a11bb6abc1f67887a5567be2b925143fabdb4dd",
+    "outputs/main/figures/final/04_paired_effects.png": "c9bc711fb7d6ded1b9157f1c1b8edc3e2a420f89d98b67aaaf3660f47c84c721",
+    "outputs/main/figures/final/07_performance_cost.png": "5e3a45ce3c35859a8a7d44f35f2b7469b4963adb37c2411d8746eae4fa087939",
+    "outputs/main/figures/final/02_training_curves.png": "61dfca12f35904e55e44ad7d0c76cd776af20053aed83068e79479e1cbd1f37c",
+    "outputs/main/figures/final/06_per_class.png": "e78c50b08f70218ccc95a6bfbdece0c7fe14421dc0532b37246355bb5b5b44f2"
+  }
+}

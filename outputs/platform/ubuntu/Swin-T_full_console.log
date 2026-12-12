@@ -1,0 +1,114 @@
+SMOKE PASSED: Swin-T cuda:0
+Swin-T budget=full seed=0 epoch=1 head: val_F1=0.464978 best=0.464978 train=58.5s val=4.1s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+Swin-T budget=full seed=0 epoch=2 head: val_F1=0.485994 best=0.485994 train=57.6s val=4.3s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+Swin-T budget=full seed=0 epoch=3 finetune: val_F1=0.569671 best=0.569671 train=123.2s val=3.8s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~40.4 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=4 finetune: val_F1=0.677228 best=0.677228 train=118.6s val=3.7s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~37.6 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=5 finetune: val_F1=0.687620 best=0.687620 train=121.4s val=4.0s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~35.6 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=6 finetune: val_F1=0.703844 best=0.703844 train=123.7s val=3.6s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~33.7 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=7 finetune: val_F1=0.706938 best=0.706938 train=120.9s val=4.3s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~31.6 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=8 finetune: val_F1=0.703021 best=0.706938 train=119.1s val=4.0s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~29.4 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=9 finetune: val_F1=0.767720 best=0.767720 train=119.1s val=3.5s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~27.2 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=10 finetune: val_F1=0.751267 best=0.767720 train=121.3s val=4.0s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~25.1 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=11 finetune: val_F1=0.737368 best=0.767720 train=120.5s val=3.8s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~23.0 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=12 finetune: val_F1=0.761455 best=0.767720 train=121.5s val=3.7s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~20.9 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=13 finetune: val_F1=0.714069 best=0.767720 train=121.7s val=3.9s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~18.8 min; early stopping may shorten it.
+Swin-T budget=full seed=0 epoch=14 finetune: val_F1=0.737354 best=0.767720 train=122.4s val=3.5s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~16.8 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "Swin-T", "seed": 0, "metrics": [{"macro_f1": 0.7400759802101179, "accuracy": 0.8635743519781719, "balanced_accuracy": 0.7612061757143271, "macro_ovr_auc": 0.9836611443486926, "n": 733, "model": "Swin-T", "seed": 0, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7677203108614311, "accuracy": 0.8962264150943396, "balanced_accuracy": 0.7852249701837675, "macro_ovr_auc": 0.9876243592076197, "n": 636, "model": "Swin-T", "seed": 0, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 1638.2812567090004}
+Swin-T budget=full seed=1 epoch=1 head: val_F1=0.426100 best=0.426100 train=54.0s val=3.7s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+Swin-T budget=full seed=1 epoch=2 head: val_F1=0.447226 best=0.447226 train=56.9s val=4.6s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+Swin-T budget=full seed=1 epoch=3 finetune: val_F1=0.600145 best=0.600145 train=122.6s val=3.9s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~40.3 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=4 finetune: val_F1=0.622604 best=0.622604 train=121.5s val=3.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~38.0 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=5 finetune: val_F1=0.679595 best=0.679595 train=120.3s val=3.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~35.7 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=6 finetune: val_F1=0.685808 best=0.685808 train=119.0s val=3.7s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~33.4 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=7 finetune: val_F1=0.686151 best=0.686151 train=121.6s val=3.9s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~31.4 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=8 finetune: val_F1=0.698536 best=0.698536 train=119.2s val=3.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~29.2 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=9 finetune: val_F1=0.706033 best=0.706033 train=120.4s val=3.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~27.1 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=10 finetune: val_F1=0.731077 best=0.731077 train=121.4s val=4.1s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~25.1 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=11 finetune: val_F1=0.741263 best=0.741263 train=123.6s val=4.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~23.0 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=12 finetune: val_F1=0.758616 best=0.758616 train=124.4s val=4.1s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~21.0 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=13 finetune: val_F1=0.727005 best=0.758616 train=121.8s val=4.2s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~18.9 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=14 finetune: val_F1=0.725357 best=0.758616 train=120.5s val=4.1s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~16.8 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=15 finetune: val_F1=0.765551 best=0.765551 train=120.9s val=3.9s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~14.7 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=16 finetune: val_F1=0.748566 best=0.765551 train=122.4s val=3.9s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~12.6 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=17 finetune: val_F1=0.737356 best=0.765551 train=123.5s val=3.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~10.5 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=18 finetune: val_F1=0.740323 best=0.765551 train=118.5s val=4.0s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~8.4 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=19 finetune: val_F1=0.751201 best=0.765551 train=123.8s val=4.5s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~6.3 min; early stopping may shorten it.
+Swin-T budget=full seed=1 epoch=20 finetune: val_F1=0.733564 best=0.765551 train=124.6s val=4.0s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~4.2 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "Swin-T", "seed": 1, "metrics": [{"macro_f1": 0.750318702777211, "accuracy": 0.8676671214188267, "balanced_accuracy": 0.7593248728930561, "macro_ovr_auc": 0.9828692447375406, "n": 733, "model": "Swin-T", "seed": 1, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7655511372670725, "accuracy": 0.8915094339622641, "balanced_accuracy": 0.7726173109753389, "macro_ovr_auc": 0.9866798053796728, "n": 636, "model": "Swin-T", "seed": 1, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 2401.487409565001}
+Swin-T budget=full seed=2 epoch=1 head: val_F1=0.432397 best=0.432397 train=57.6s val=3.6s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+Swin-T budget=full seed=2 epoch=2 head: val_F1=0.454366 best=0.454366 train=57.8s val=4.0s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+Swin-T budget=full seed=2 epoch=3 finetune: val_F1=0.615247 best=0.615247 train=122.3s val=4.1s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~40.3 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=4 finetune: val_F1=0.677661 best=0.677661 train=123.1s val=4.1s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~38.3 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=5 finetune: val_F1=0.686826 best=0.686826 train=119.6s val=3.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~35.8 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=6 finetune: val_F1=0.691816 best=0.691816 train=120.8s val=3.5s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~33.6 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=7 finetune: val_F1=0.653499 best=0.691816 train=121.2s val=3.5s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~31.5 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=8 finetune: val_F1=0.675541 best=0.691816 train=120.5s val=3.4s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~29.3 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=9 finetune: val_F1=0.693835 best=0.693835 train=120.6s val=4.0s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~27.2 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=10 finetune: val_F1=0.743472 best=0.743472 train=121.4s val=3.9s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~25.1 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=11 finetune: val_F1=0.741657 best=0.743472 train=120.1s val=3.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~23.0 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=12 finetune: val_F1=0.718569 best=0.743472 train=119.2s val=5.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~20.9 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=13 finetune: val_F1=0.741665 best=0.743472 train=119.8s val=4.2s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~18.8 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=14 finetune: val_F1=0.728729 best=0.743472 train=122.9s val=3.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~16.7 min; early stopping may shorten it.
+Swin-T budget=full seed=2 epoch=15 finetune: val_F1=0.740282 best=0.743472 train=122.3s val=3.8s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~14.7 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "Swin-T", "seed": 2, "metrics": [{"macro_f1": 0.7330817252724137, "accuracy": 0.8553888130968622, "balanced_accuracy": 0.7587219521314369, "macro_ovr_auc": 0.9803285733385912, "n": 733, "model": "Swin-T", "seed": 2, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7434724898840857, "accuracy": 0.8820754716981132, "balanced_accuracy": 0.7667645599484944, "macro_ovr_auc": 0.9850355675621989, "n": 636, "model": "Swin-T", "seed": 2, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 1763.4866968689985}
+| seed | epochs | best_epoch | macro_f1 | accuracy | balanced_accuracy | macro_ovr_auc |
+|---|---|---|---|---|---|---|
+| 0 | 14 | 9 | 0.76772 | 0.89623 | 0.78522 | 0.98762 |
+| 1 | 20 | 15 | 0.76555 | 0.89151 | 0.77262 | 0.98668 |
+| 2 | 15 | 10 | 0.74347 | 0.88208 | 0.76676 | 0.98504 |
+| mean | unavailable | unavailable | 0.75891 | 0.88994 | 0.77487 | 0.98645 |
+| SD (ddof=1) | unavailable | unavailable | 0.01342 | 0.00721 | 0.00943 | 0.00131 |
+NEXT STAGE (NOT STARTED): {"next_stage": "ResNet18_50pct", "available": true, "source": "outputs/main/runs/ResNet18/seed0/training_history.csv", "single_seed_max_epoch_s": 456.1420292454353, "stage_max_epoch_s": 456.1420292454353, "planning_reserve_30_to_60pct_s": [592.9846380190659, 729.8272467926965], "scope": "Measured train/validation/checkpoint epochs, scaled by training images; excludes load/download/preflight; early stopping and thermals uncertain."}
+Requested command finished. No next model was started or queued.
+{"stage": "Swin-T", "verified_seeds": [0, 1, 2], "completed": true, "next_stage_started": false, "process_exit_checked": true}
+Requested command finished. No next model was started or queued.
+This model stage has finished and exited. No next model was started.

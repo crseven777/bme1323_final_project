@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-12-08T14:02:10+0800",
+  "python": "3.9.6 (default, Dec  2 2025, 07:27:58) \n[Clang 17.0.0 (clang-1700.6.3.2)]",
+  "executable": "/Users/wll/Desktop/school/医学统计/final project/.venv/bin/python",
+  "architecture": "arm64",
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "mps_built": true,
+  "mps_available": false,
+  "hardware": {
+    "returncode": 0,
+    "stdout": "Hardware:\n\n    Hardware Overview:\n\n      Model Name: MacBook Air\n      Model Identifier: Mac16,12\n      Model Number: Z1CU0002ECH/A\n      Chip: Apple M4\n      Total Number of Cores: 10 (4 performance and 6 efficiency)\n      Memory: 16 GB\n      System Firmware Version: 13822.1.2\n      OS Loader Version: 13822.1.2\n\nGraphics/Displays:\n\n    Apple M4:\n\n      Chipset Model: Apple M4\n      Type: GPU\n      Bus: Built-In\n      Total Number of Cores: 10\n      Vendor: Apple (0x106b)\n      Metal: Supported",
+    "stderr": ""
+  },
+  "sysctl_memory": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "sysctl: sysctl fmt -1 1024 1: Operation not permitted"
+  },
+  "swap": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "sysctl: sysctl fmt -1 1024 1: Operation not permitted"
+  },
+  "memory_pressure": {
+    "returncode": 0,
+    "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%",
+    "stderr": ""
+  },
+  "translation": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "sysctl: sysctl fmt -1 1024 1: Operation not permitted"
+  },
+  "versions": {
+    "torch": "2.2.2",
+    "torchvision": "0.17.2",
+    "timm": "unavailable",
+    "medmnist": "3.0.2",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.4",
+    "pillow": "11.3.0",
+    "pyyaml": "unavailable",
+    "psutil": "unavailable"
+  },
+  "mps_tensor_backward": {
+    "passed": false,
+    "error": "RuntimeError('The MPS backend is supported on MacOS 12.3+.Current OS version can be queried using `sw_vers`')"
+  }
+}

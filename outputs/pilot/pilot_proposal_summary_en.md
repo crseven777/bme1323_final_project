@@ -1,0 +1,11 @@
+# Pilot Project
+
+We implemented a single-seed local feasibility pilot for seven-class DermaMNIST classification using PCA plus multinomial logistic regression, ImageNet-pretrained ResNet18, non-distilled DeiT-Tiny, and Swin-T. DeiT-Tiny represents a lightweight ViT approach; Swin-T is a strong Transformer reference, without a claim of current dataset-leading performance.
+
+The official 224-pixel NPZ was checksum-verified. The supplied index mapping was checked against image content and labels. Available lesion IDs, confirmed duplicate pairs, and exact-pixel duplicates were grouped before applying training-over-validation-over-test priority. Approximately 20% of training lesion groups were sampled within class, retaining all their images. Validation predictions were averaged within lesion group. All methods shared seed-0 manifests. No test performance was computed.
+
+Deep models used two head-training epochs followed by three full-parameter fine-tuning epochs, weighted cross-entropy, AdamW, float32, and an effective batch near 32. ResNet batch-normalization running statistics were fixed. GPU availability was confirmed by an MPS backward pass outside the restricted process; restricted-process failure was recorded separately. Actual per-model devices, parameter counts, epoch times, and sampled memory are recorded.
+
+Completed validation results (lesion level): PCA + multinomial logistic regression: Macro-F1 0.296, accuracy 0.557; ResNet18: Macro-F1 0.468, accuracy 0.764; DeiT-Tiny: Macro-F1 0.535, accuracy 0.789; Swin-T: Macro-F1 0.481, accuracy 0.777. Pending methods: none. Per-class metrics, probability-based macro OVR AUC, confusion matrices, training curves, and checkpoint recovery checks accompany completed runs.
+
+The measured epoch times were extrapolated by training-image count to nine 2+20-epoch main runs and two additional 50% label-budget runs; see formal_runtime_estimate.csv. Thermal throttling and other workloads remain sources of uncertainty. Validation was repeatedly used for model selection, so these are feasibility results rather than unbiased test estimates or confirmatory superiority evidence. The extended study retains the pre-specified DeiT-versus-ResNet comparison, independent grouped evaluation, uncertainty estimation, and a label-budget robustness check.

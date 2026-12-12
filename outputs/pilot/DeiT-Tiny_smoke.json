@@ -1,0 +1,82 @@
+{
+  "model": "DeiT-Tiny",
+  "model_id": "deit_tiny_patch16_224.fb_in1k",
+  "device": "mps",
+  "microbatch": 8,
+  "load_download_s": 0.9970220830000471,
+  "input_shape": [
+    8,
+    3,
+    224,
+    224
+  ],
+  "output_shape": [
+    8,
+    7
+  ],
+  "total_parameters": 5525767,
+  "pretrained_config": {
+    "url": "https://dl.fbaipublicfiles.com/deit/deit_tiny_patch16_224-a1311bcf.pth",
+    "hf_hub_id": "timm/deit_tiny_patch16_224.fb_in1k",
+    "architecture": "deit_tiny_patch16_224",
+    "tag": "fb_in1k",
+    "custom_load": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "fixed_input_size": true,
+    "interpolation": "bicubic",
+    "crop_pct": 0.9,
+    "crop_mode": "center",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "num_classes": 1000,
+    "pool_size": null,
+    "first_conv": "patch_embed.proj",
+    "classifier": "head",
+    "license": "apache-2.0"
+  },
+  "stages": [
+    {
+      "train_loss": 1.8041326775742625,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "mps_current_allocated_peak_bytes": 26984448,
+      "mps_driver_allocated_peak_bytes": 109264896,
+      "stage": "head",
+      "seconds": 0.8460407090024091,
+      "head_updated": true,
+      "backbone_updated": false,
+      "trainable_parameters": 1351
+    },
+    {
+      "train_loss": 2.329076086586461,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "mps_current_allocated_peak_bytes": 58245376,
+      "mps_driver_allocated_peak_bytes": 486883328,
+      "stage": "finetune",
+      "seconds": 2.26379533301224,
+      "head_updated": true,
+      "backbone_updated": true,
+      "trainable_parameters": 5525767
+    }
+  ],
+  "checkpoint_restore_passed": true,
+  "checkpoint_sha256": "019bd933619e7272c830269904db85ace8e17c8d8fc238065765f00af86b112a",
+  "peak_sampled_rss_bytes": 776011776,
+  "peak_sampled_system_used_bytes": 7216152576,
+  "peak_sampled_swap_used_bytes": 0,
+  "minimum_sampled_available_bytes": 4768268288,
+  "memory_sampling_interval_s": 1
+}

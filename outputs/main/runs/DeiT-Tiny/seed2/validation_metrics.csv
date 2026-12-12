@@ -1,0 +1,3 @@
+macro_f1,accuracy,balanced_accuracy,macro_ovr_auc,n,model,seed,budget,split,unit
+0.7415375641741174,0.869031377899045,0.7475147915090972,0.9769246349388782,733,DeiT-Tiny,2,full,validation,image
+0.775611473603672,0.8946540880503144,0.7871291322690356,0.9814792035213146,636,DeiT-Tiny,2,full,validation,lesion

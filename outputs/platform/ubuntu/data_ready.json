@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "199dffca481305e9abc059e1a4e9c65d54915a7dc60109dfe81ca5daa9e7a4a0",
+  "npz_sha256": "0143c9ae425867916d9d2a7769ed1a9b7b8c5eb9324a4bb384be6ef4d42da22d",
+  "array_sha256": {
+    "data/train_images.npy": "d229be1391b98097903f9d959126c35093cc48f41873ab7573f88bc1bdf409b6",
+    "data/val_images.npy": "75a864f1e1cb56d03776fbe3838628a06ad359604a71e9073f314b344a94a5cb",
+    "data/test_images.npy": "7934cef482912656acbab9dfedf75b4d502e08831457493809f1df6d7f4a9256"
+  },
+  "scope": "Raw pixels, labels and grouping integrity only; no test inference."
+}

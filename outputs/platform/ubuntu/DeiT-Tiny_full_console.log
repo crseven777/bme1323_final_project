@@ -1,0 +1,122 @@
+SMOKE PASSED: DeiT-Tiny cuda:0
+DeiT-Tiny budget=full seed=0 epoch=1 head: val_F1=0.360991 best=0.360991 train=35.7s val=1.7s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+DeiT-Tiny budget=full seed=0 epoch=2 head: val_F1=0.453619 best=0.453619 train=35.2s val=1.5s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+DeiT-Tiny budget=full seed=0 epoch=3 finetune: val_F1=0.543933 best=0.543933 train=51.1s val=1.7s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~16.8 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=4 finetune: val_F1=0.685387 best=0.685387 train=54.9s val=1.7s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~16.5 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=5 finetune: val_F1=0.665490 best=0.685387 train=51.1s val=1.6s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~15.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=6 finetune: val_F1=0.669985 best=0.685387 train=55.7s val=1.8s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~14.7 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=7 finetune: val_F1=0.661299 best=0.685387 train=52.5s val=1.8s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~13.7 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=8 finetune: val_F1=0.707698 best=0.707698 train=52.9s val=1.9s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~12.8 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=9 finetune: val_F1=0.687724 best=0.707698 train=55.1s val=1.8s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~12.0 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=10 finetune: val_F1=0.743409 best=0.743409 train=55.4s val=2.1s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~11.1 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=11 finetune: val_F1=0.708680 best=0.743409 train=51.9s val=1.7s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~10.1 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=12 finetune: val_F1=0.736499 best=0.743409 train=52.6s val=1.6s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~9.2 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=13 finetune: val_F1=0.714207 best=0.743409 train=55.6s val=1.9s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~8.3 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=14 finetune: val_F1=0.736277 best=0.743409 train=51.4s val=1.6s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~7.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=0 epoch=15 finetune: val_F1=0.719353 best=0.743409 train=52.6s val=1.6s
+ETA from this model/device: seed 0, remaining maximum-epoch budget ~6.4 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "DeiT-Tiny", "seed": 0, "metrics": [{"macro_f1": 0.732261672618276, "accuracy": 0.849931787175989, "balanced_accuracy": 0.7750108114893087, "macro_ovr_auc": 0.9764899527012919, "n": 733, "model": "DeiT-Tiny", "seed": 0, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7434092044137112, "accuracy": 0.8757861635220126, "balanced_accuracy": 0.8022584427903837, "macro_ovr_auc": 0.9803737391663925, "n": 636, "model": "DeiT-Tiny", "seed": 0, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 793.4516948390001}
+DeiT-Tiny budget=full seed=1 epoch=1 head: val_F1=0.388800 best=0.388800 train=34.3s val=1.9s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+DeiT-Tiny budget=full seed=1 epoch=2 head: val_F1=0.431627 best=0.431627 train=35.9s val=1.7s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+DeiT-Tiny budget=full seed=1 epoch=3 finetune: val_F1=0.635399 best=0.635399 train=56.3s val=1.9s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~18.5 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=4 finetune: val_F1=0.647550 best=0.647550 train=56.8s val=1.7s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~17.6 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=5 finetune: val_F1=0.706766 best=0.706766 train=58.7s val=1.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~16.8 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=6 finetune: val_F1=0.644842 best=0.706766 train=50.8s val=1.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~15.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=7 finetune: val_F1=0.716451 best=0.716451 train=55.6s val=1.9s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~14.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=8 finetune: val_F1=0.707134 best=0.716451 train=52.4s val=1.8s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~13.3 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=9 finetune: val_F1=0.698108 best=0.716451 train=55.1s val=1.8s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~12.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=10 finetune: val_F1=0.689276 best=0.716451 train=52.7s val=1.7s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~11.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=11 finetune: val_F1=0.770203 best=0.770203 train=56.7s val=1.8s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~10.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=12 finetune: val_F1=0.732488 best=0.770203 train=52.8s val=1.7s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~9.5 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=13 finetune: val_F1=0.723560 best=0.770203 train=56.3s val=2.0s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~8.5 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=14 finetune: val_F1=0.719445 best=0.770203 train=53.6s val=1.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~7.6 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=15 finetune: val_F1=0.754669 best=0.770203 train=53.7s val=1.6s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~6.6 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=1 epoch=16 finetune: val_F1=0.738093 best=0.770203 train=54.8s val=1.8s
+ETA from this model/device: seed 1, remaining maximum-epoch budget ~5.7 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "DeiT-Tiny", "seed": 1, "metrics": [{"macro_f1": 0.7606934021858349, "accuracy": 0.8813096862210096, "balanced_accuracy": 0.7477284551267075, "macro_ovr_auc": 0.9746876214100456, "n": 733, "model": "DeiT-Tiny", "seed": 1, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.7702025335896439, "accuracy": 0.9072327044025157, "balanced_accuracy": 0.7560629749809069, "macro_ovr_auc": 0.980977724010618, "n": 636, "model": "DeiT-Tiny", "seed": 1, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 868.9765604330005}
+DeiT-Tiny budget=full seed=2 epoch=1 head: val_F1=0.356602 best=0.356602 train=34.2s val=1.7s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+DeiT-Tiny budget=full seed=2 epoch=2 head: val_F1=0.409198 best=0.409198 train=35.1s val=1.8s
+ETA: full-parameter CUDA epoch has not yet been measured; full-run ETA unavailable.
+DeiT-Tiny budget=full seed=2 epoch=3 finetune: val_F1=0.579583 best=0.579583 train=55.9s val=1.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~18.3 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=4 finetune: val_F1=0.646577 best=0.646577 train=51.2s val=1.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~16.6 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=5 finetune: val_F1=0.692437 best=0.692437 train=56.1s val=1.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~15.9 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=6 finetune: val_F1=0.639648 best=0.692437 train=53.5s val=1.5s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~14.9 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=7 finetune: val_F1=0.694930 best=0.694930 train=49.2s val=1.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~13.7 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=8 finetune: val_F1=0.693256 best=0.694930 train=53.8s val=2.0s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~12.9 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=9 finetune: val_F1=0.698913 best=0.698913 train=54.7s val=1.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~12.0 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=10 finetune: val_F1=0.717066 best=0.717066 train=54.4s val=1.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~11.1 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=11 finetune: val_F1=0.706287 best=0.717066 train=52.5s val=1.8s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~10.1 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=12 finetune: val_F1=0.734253 best=0.734253 train=51.5s val=1.6s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~9.2 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=13 finetune: val_F1=0.727493 best=0.734253 train=52.9s val=1.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~8.3 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=14 finetune: val_F1=0.680779 best=0.734253 train=54.4s val=1.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~7.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=15 finetune: val_F1=0.742898 best=0.742898 train=52.7s val=2.0s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~6.4 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=16 finetune: val_F1=0.702225 best=0.742898 train=53.2s val=1.8s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~5.5 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=17 finetune: val_F1=0.759347 best=0.759347 train=52.3s val=1.8s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~4.6 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=18 finetune: val_F1=0.762003 best=0.762003 train=52.7s val=1.8s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~3.7 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=19 finetune: val_F1=0.734713 best=0.762003 train=53.9s val=1.7s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~2.8 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=20 finetune: val_F1=0.757404 best=0.762003 train=56.5s val=1.8s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~1.8 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=21 finetune: val_F1=0.775611 best=0.775611 train=54.0s val=2.0s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~0.9 min; early stopping may shorten it.
+DeiT-Tiny budget=full seed=2 epoch=22 finetune: val_F1=0.767119 best=0.775611 train=53.5s val=1.8s
+ETA from this model/device: seed 2, remaining maximum-epoch budget ~0.0 min; early stopping may shorten it.
+SEED COMPLETED: {"model": "DeiT-Tiny", "seed": 2, "metrics": [{"macro_f1": 0.7415375641741174, "accuracy": 0.869031377899045, "balanced_accuracy": 0.7475147915090972, "macro_ovr_auc": 0.9769246349388782, "n": 733, "model": "DeiT-Tiny", "seed": 2, "budget": "full", "split": "validation", "unit": "image"}, {"macro_f1": 0.775611473603672, "accuracy": 0.8946540880503144, "balanced_accuracy": 0.7871291322690356, "macro_ovr_auc": 0.9814792035213146, "n": 636, "model": "DeiT-Tiny", "seed": 2, "budget": "full", "split": "validation", "unit": "lesion"}], "training_wall_s": 1182.4375280969998}
+| seed | epochs | best_epoch | macro_f1 | accuracy | balanced_accuracy | macro_ovr_auc |
+|---|---|---|---|---|---|---|
+| 0 | 15 | 10 | 0.74341 | 0.87579 | 0.80226 | 0.98037 |
+| 1 | 16 | 11 | 0.77020 | 0.90723 | 0.75606 | 0.98098 |
+| 2 | 22 | 21 | 0.77561 | 0.89465 | 0.78713 | 0.98148 |
+| mean | unavailable | unavailable | 0.76307 | 0.89256 | 0.78182 | 0.98094 |
+| SD (ddof=1) | unavailable | unavailable | 0.01724 | 0.01583 | 0.02355 | 0.00055 |
+NEXT STAGE (NOT STARTED): {"next_stage": "Swin-T", "available": false, "reason": "No full CUDA epoch measured for the next model. M4 timings are not converted by an assumed GPU multiplier."}
+Requested command finished. No next model was started or queued.
+{"stage": "DeiT-Tiny", "verified_seeds": [0, 1, 2], "completed": true, "next_stage_started": false, "process_exit_checked": true}
+Requested command finished. No next model was started or queued.
+This model stage has finished and exited. No next model was started.

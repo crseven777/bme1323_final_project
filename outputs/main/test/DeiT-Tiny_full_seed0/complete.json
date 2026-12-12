@@ -1,0 +1,16 @@
+{
+  "test_lock_sha256": "4a58c040bb19a9a9f47c3b4d488e121fccd06c57d08c8887c5fda4a664f66d32",
+  "model": "DeiT-Tiny",
+  "seed": 0,
+  "budget": "full",
+  "test_inference_and_load_s": 2.9201561240006413,
+  "device": "cuda:0",
+  "artifacts": {
+    "outputs/main/test/DeiT-Tiny_full_seed0/test_image_confusion.json": "0cea7408fcd5d9f3659349e3a83600fc0226c8e0f1124403da39c77ef74f4b16",
+    "outputs/main/test/DeiT-Tiny_full_seed0/test_metrics.csv": "c654fcf0d5a0572276a25591bc98ad3acb6025aac0735070aa8af5aa5d1c0383",
+    "outputs/main/test/DeiT-Tiny_full_seed0/test_image.csv": "b0c27159b0f0d522ebff0393a1e25573411d1ffe6fcfd1cfcccd3c3288c8ef8b",
+    "outputs/main/test/DeiT-Tiny_full_seed0/test_class_metrics.csv": "f5376981910b198bb899efdbebd58cf034f6409d7bd0538880c88736439948ce",
+    "outputs/main/test/DeiT-Tiny_full_seed0/test_lesion_confusion.json": "c57719facb1c7db6acc3b9e9c2a93d2e60a742b6cb7a52c9396f24d8cd4fe411",
+    "outputs/main/test/DeiT-Tiny_full_seed0/test_lesion.csv": "9173d8f22bf44fbddd364340524b68f309d12d94df454e2e3ae01821a71d8560"
+  }
+}

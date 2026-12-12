@@ -1,0 +1,118 @@
+{
+  "status": "completed",
+  "model": "PCA_LogReg",
+  "seed": 0,
+  "identity": {
+    "protocol_sha256": "199dffca481305e9abc059e1a4e9c65d54915a7dc60109dfe81ca5daa9e7a4a0",
+    "manifest_sha256": {
+      "train": "ccb29e7c75cd91fa7f58d8dd31847a515789639285f8518ef09dde5c02f0cf35",
+      "val": "e74dfcbbf791231125f6bc2c46aa5e7d84d69a0e663c99943b1589427648628c",
+      "test": "ac09b0e7057ec12a337f36fcd66ec74b9d86143ff8e26ca61265b76d88a22deb"
+    },
+    "config_sha256": "434bb54a45cc268c08130d0cb86b6e59ba04e6fceca3d31a47bd969978fb3ed1",
+    "source_sha256": {
+      "src/main_pca.py": "fb0e861c0efb2dbc66a3a61a8431f059c71bfc1ccf3769dd67d41f7daadd80c1",
+      "src/main_protocol.py": "3b4e05596c5d8051a2701f2ee934f3c7885efd1f7e9c0c721c7ee5037bb704dd",
+      "src/metrics.py": "1d4828bc6d3fba5592490ff1d1bcf88cf3211557aab9824fd56b2a2a4fbe60c3",
+      "src/common.py": "4edbfb5a6fac402a5b50e98549d9b4c3136d8bf492fbcda9fff44e8c51c5998d"
+    }
+  },
+  "selected_dimension": 64,
+  "selected_C": 1.0,
+  "selected_on": "validation lesion Macro-F1",
+  "epochs": null,
+  "best_epoch": null,
+  "completed_candidates": 9,
+  "metrics": [
+    {
+      "macro_f1": 0.3674672788047199,
+      "accuracy": 0.6057298772169167,
+      "balanced_accuracy": 0.4963645412918563,
+      "macro_ovr_auc": 0.8662749938905995,
+      "n": 733,
+      "model": "PCA_LogReg",
+      "seed": 0,
+      "unit": "image",
+      "split": "validation",
+      "stage": "main",
+      "status": "completed"
+    },
+    {
+      "macro_f1": 0.38068920213044566,
+      "accuracy": 0.6525157232704403,
+      "balanced_accuracy": 0.5121806565480075,
+      "macro_ovr_auc": 0.8847500323648624,
+      "n": 636,
+      "model": "PCA_LogReg",
+      "seed": 0,
+      "unit": "lesion",
+      "split": "validation",
+      "stage": "main",
+      "status": "completed"
+    }
+  ],
+  "runtime": {
+    "model": "PCA_LogReg",
+    "seed": 0,
+    "stage": "main",
+    "device": "cpu",
+    "train_images": 8055,
+    "train_groups": 5667,
+    "training_selection_wall_s": 2.3774877499963623,
+    "checkpoint_load_and_checks_s": 1.0133872919832356,
+    "stage_wall_s": 3.406627958000172,
+    "timing_scope": "training_selection includes RGB preprocessing, one shared PCA, 9 scaler/classifier candidate evaluations, checkpoint writes; preflight, restored-model checks, figures/report excluded",
+    "resumed_candidates": 0,
+    "microbatch": null,
+    "gradient_accumulation": null,
+    "mps_current_allocated_peak_bytes": null,
+    "mps_driver_allocated_peak_bytes": null,
+    "classifier_fitted_numeric_parameters": 455,
+    "pipeline_stored_numeric_parameters": 1585735,
+    "peak_sampled_rss_bytes": 2713092096,
+    "peak_sampled_system_used_bytes": 7364820992,
+    "peak_sampled_swap_used_bytes": 0,
+    "minimum_sampled_available_bytes": 4862623744,
+    "memory_sampling_interval_s": 1,
+    "preprocess_train_and_val_s": 1.1323210829868913,
+    "shared_pca_fit_or_restore_and_save_s": 0.7987140839977656,
+    "train_val_pca_transform_s": 0.05942829098785296,
+    "grid_fit_validation_and_resume_checkpoint_s": 0.3261138329980895
+  },
+  "numerical_checks": {
+    "all_parameters_finite": true,
+    "pca_fitted_rows": 8055,
+    "scaler_fitted_rows": 8055,
+    "train_mean_exact_match": true,
+    "orthogonality_max_abs_error": 1.8631770108967771e-06,
+    "first8_train_projection_variance_max_relative_error": 1.8562491343231298e-06,
+    "nonBLAS_float64_all_val_projection_max_abs_error": 0.0003127490331493732,
+    "nonBLAS_float64_all_val_probability_max_abs_error": 1.8381087645513716e-05,
+    "all_validation_argmax_identical": true,
+    "fixed_tolerances": {
+      "orthogonality": 0.0001,
+      "first8_variance_relative": 0.001,
+      "projection_absolute": 0.0005,
+      "probability_absolute": 0.0001
+    },
+    "limitation": "Fitted moments and full validation inference independently checked; not an independent non-BLAS refit of randomized SVD."
+  },
+  "best_checkpoint": "checkpoints/main/PCA_LogReg_best.joblib",
+  "resume_checkpoint": "checkpoints/main/PCA_LogReg_last.joblib",
+  "test_inference_performed": false,
+  "next_stage": "ResNet18",
+  "next_stage_status": "awaiting_user_start",
+  "artifact_sha256": {
+    "checkpoints/main/PCA_LogReg_best.joblib": "df8063d0f998730bc50464143fbc1d1a41499bf595d5aa496e2ee7fa0c0bb4a7",
+    "checkpoints/main/PCA_LogReg_last.joblib": "2892f0973e204401278e41750c074762b101ae9a4a7741d9607835a3191e4626",
+    "checkpoints/main/PCA_LogReg_shared.joblib": "3c569ba2e511832d1e26a44747e1c478c56c6b9ed1db43a6274d96c1e861555f",
+    "outputs/main/pca_search.csv": "8964b45e46959bb7d16b3b50561f7f2f2ee596f55767fed54df769e7ded3eb84",
+    "outputs/main/metrics.csv": "421b10c9d649c4f46e6703bf5f2b6a31c8124c97bc3ddbe51a752e03460ffc86",
+    "outputs/main/class_metrics.csv": "f70c63cd5b07c6ac879d4939dee84ff9b734208d8babca5ea840117f4c8d8cf8",
+    "outputs/main/training_history.csv": "1b60da5a3a5af0d49a329ce05bda3253085ac238cb2e1d7c2c9dfe96e2d707b8",
+    "outputs/main/runtime_summary.csv": "b7918b4d697e056dfffa51793dc9bf3edc20db83d48abd8802c9ec1303694596",
+    "outputs/main/PCA_LogReg_numerical_checks.json": "510a54d0aa3c5f139a6057c777a46638549dd7f4d1da4667859150b9ae3a178c",
+    "outputs/main/predictions/PCA_LogReg_seed0_validation_image.csv": "14f586d035b088a52ac1480470e9f04b9e91d95816b5af8bbd4d49021bdbae58",
+    "outputs/main/predictions/PCA_LogReg_seed0_validation_lesion.csv": "81de9a7d4b9bdc27b60f78687ef16cb0312f3b915b32ecc68a4aa63e389a777e"
+  }
+}

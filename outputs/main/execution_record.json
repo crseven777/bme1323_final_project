@@ -1,0 +1,9 @@
+{
+  "training_command": "dermamnist_benchmark/.conda/bin/python dermamnist_benchmark/run_main.py --model PCA_LogReg --seed 0 --environment-tag unsandboxed",
+  "training_exit_code": 0,
+  "verification_command": "dermamnist_benchmark/.conda/bin/python dermamnist_benchmark/verify_main_stage.py",
+  "verification_exit_code": 0,
+  "test_evaluation": false,
+  "next_stage_started": false,
+  "automatic_next_stage": false
+}

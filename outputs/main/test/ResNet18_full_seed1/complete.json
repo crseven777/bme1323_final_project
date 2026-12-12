@@ -1,0 +1,16 @@
+{
+  "test_lock_sha256": "4a58c040bb19a9a9f47c3b4d488e121fccd06c57d08c8887c5fda4a664f66d32",
+  "model": "ResNet18",
+  "seed": 1,
+  "budget": "full",
+  "test_inference_and_load_s": 2.798163162000492,
+  "device": "cuda:0",
+  "artifacts": {
+    "outputs/main/test/ResNet18_full_seed1/test_image_confusion.json": "c3363cabd08d77208519bbe32c24d95512684d8caaba20b6c35024d6c40d32d6",
+    "outputs/main/test/ResNet18_full_seed1/test_metrics.csv": "3655a274b52ad6d2fe1243b9e0d999944610d7d445ff161ef98355628a09a225",
+    "outputs/main/test/ResNet18_full_seed1/test_image.csv": "0e152a30e4e82aa774974ca46bcd2b043839801dad502bf949834113d4c7cc8a",
+    "outputs/main/test/ResNet18_full_seed1/test_class_metrics.csv": "6cfe240596963392aad61935c588f5821355548f65a2caba3f2f58294e7944d3",
+    "outputs/main/test/ResNet18_full_seed1/test_lesion_confusion.json": "4ffe266087d1833c900c62222891048a087c6b3867c18c899631e570084aa1fe",
+    "outputs/main/test/ResNet18_full_seed1/test_lesion.csv": "aff130c214125af2b171871da7ec65dad59f970a5d9c00e254895869018b8b0e"
+  }
+}

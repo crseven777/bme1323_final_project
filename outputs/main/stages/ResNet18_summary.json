@@ -1,0 +1,128 @@
+{
+  "stage": "ResNet18",
+  "status": "completed",
+  "results": [
+    {
+      "seed": 0,
+      "epochs": 19,
+      "best_epoch": 14,
+      "macro_f1": 0.7163741808477105,
+      "accuracy": 0.85062893081761,
+      "balanced_accuracy": 0.710850958650421,
+      "macro_ovr_auc": 0.9795180908631543
+    },
+    {
+      "seed": 1,
+      "epochs": 16,
+      "best_epoch": 11,
+      "macro_f1": 0.7312843635254485,
+      "accuracy": 0.8757861635220126,
+      "balanced_accuracy": 0.7470722966007631,
+      "macro_ovr_auc": 0.9783782050970781
+    },
+    {
+      "seed": 2,
+      "epochs": 22,
+      "best_epoch": 17,
+      "macro_f1": 0.7231662308219826,
+      "accuracy": 0.8694968553459119,
+      "balanced_accuracy": 0.730601428044585,
+      "macro_ovr_auc": 0.9812000073616319
+    }
+  ],
+  "runtime": [
+    {
+      "model": "ResNet18",
+      "seed": 0,
+      "budget": "full",
+      "device": "cuda:0",
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "training_driver_versions": [
+        "580.196.07"
+      ],
+      "load_pretrained_s": 0.23338934100002007,
+      "training_wall_s": 761.4024953480002,
+      "final_restore_validation_s": 1.283870271000069,
+      "timing_scope": "active train/validation/checkpoint wall time, excludes pretrained load, interruptions and final restore check; a crash may lose uncommitted current-epoch time",
+      "total_parameters": 11180103,
+      "trainable_parameters_head": 3591,
+      "trainable_parameters_finetune": 11180103,
+      "microbatch": 16,
+      "gradient_accumulation": 2,
+      "train_images": 8055,
+      "epochs": 19,
+      "best_epoch": 14,
+      "cuda_peak_allocated_bytes": 638388736,
+      "cuda_peak_reserved_bytes": 786432000,
+      "peak_sampled_rss_bytes": 3110809600,
+      "peak_sampled_system_used_bytes": 7901847552,
+      "peak_sampled_swap_used_bytes": 0,
+      "minimum_sampled_available_bytes": 25472540672,
+      "memory_sampling_interval_s": 1
+    },
+    {
+      "model": "ResNet18",
+      "seed": 1,
+      "budget": "full",
+      "device": "cuda:0",
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "training_driver_versions": [
+        "580.196.07"
+      ],
+      "load_pretrained_s": 0.19575215099985144,
+      "training_wall_s": 707.1937695360002,
+      "final_restore_validation_s": 1.5041182909999407,
+      "timing_scope": "active train/validation/checkpoint wall time, excludes pretrained load, interruptions and final restore check; a crash may lose uncommitted current-epoch time",
+      "total_parameters": 11180103,
+      "trainable_parameters_head": 3591,
+      "trainable_parameters_finetune": 11180103,
+      "microbatch": 16,
+      "gradient_accumulation": 2,
+      "train_images": 8055,
+      "epochs": 16,
+      "best_epoch": 11,
+      "cuda_peak_allocated_bytes": 638388736,
+      "cuda_peak_reserved_bytes": 786432000,
+      "peak_sampled_rss_bytes": 3111944192,
+      "peak_sampled_system_used_bytes": 7962472448,
+      "peak_sampled_swap_used_bytes": 0,
+      "minimum_sampled_available_bytes": 25411915776,
+      "memory_sampling_interval_s": 1
+    },
+    {
+      "model": "ResNet18",
+      "seed": 2,
+      "budget": "full",
+      "device": "cuda:0",
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "training_driver_versions": [
+        "580.196.07"
+      ],
+      "load_pretrained_s": 0.23478265800031295,
+      "training_wall_s": 890.7720943249997,
+      "final_restore_validation_s": 1.3340725369998836,
+      "timing_scope": "active train/validation/checkpoint wall time, excludes pretrained load, interruptions and final restore check; a crash may lose uncommitted current-epoch time",
+      "total_parameters": 11180103,
+      "trainable_parameters_head": 3591,
+      "trainable_parameters_finetune": 11180103,
+      "microbatch": 16,
+      "gradient_accumulation": 2,
+      "train_images": 8055,
+      "epochs": 22,
+      "best_epoch": 17,
+      "cuda_peak_allocated_bytes": 638388736,
+      "cuda_peak_reserved_bytes": 786432000,
+      "peak_sampled_rss_bytes": 3112046592,
+      "peak_sampled_system_used_bytes": 7763390464,
+      "peak_sampled_swap_used_bytes": 0,
+      "minimum_sampled_available_bytes": 25610997760,
+      "memory_sampling_interval_s": 1
+    }
+  ],
+  "next_stage": {
+    "next_stage": "DeiT-Tiny",
+    "available": false,
+    "reason": "No full CUDA epoch measured for the next model. M4 timings are not converted by an assumed GPU multiplier."
+  },
+  "automatic_next_stage": false
+}

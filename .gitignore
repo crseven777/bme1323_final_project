@@ -1,0 +1,46 @@
+# Local Python and Conda environments
+.conda*/
+/.conda-ubuntu
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache
+.ipynb_checkpoints/
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Downloaded data, trained weights, and generated transfer bundles
+/data
+/checkpoints
+/dist
+/archives/
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.npz
+*.npy
+*.tar.gz
+
+# Local code-check artifacts and cross-system transfer notes
+/outputs/code_checks/
+/outputs/acceptance_gemini/
+/outputs/acceptance_gemini_v2/
+/UBUNTU_RUNBOOK_zh.md
+/PACKAGE_CONTENTS.json
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp

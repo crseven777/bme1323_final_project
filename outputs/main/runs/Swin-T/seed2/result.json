@@ -1,0 +1,146 @@
+{
+  "status": "completed",
+  "model": "Swin-T",
+  "seed": 2,
+  "budget": "full",
+  "identity": {
+    "identity_schema": 2,
+    "protocol_sha256": "199dffca481305e9abc059e1a4e9c65d54915a7dc60109dfe81ca5daa9e7a4a0",
+    "code_sha256": {
+      "run_main.py": "51a4c064500f287413605bcfac52fcb8d156c8dfdf522b569933c12831e0f191",
+      "configs/ubuntu.yaml": "621f116da686ac6dca8b63c2bc84ef969f7dc17203ea6421b743cac31f6b254e",
+      "configs/main.yaml": "434bb54a45cc268c08130d0cb86b6e59ba04e6fceca3d31a47bd969978fb3ed1",
+      "configs/pretrained_revisions.json": "817dfd8abbcb7cb5d67aadcf3a4a5c8c19755458295bbe2c0aaf1746372e00ba",
+      "src/formal_runtime.py": "c45ce447abb090e5340b6d544ecc7c0fd3b238c74a67d0f692d747a7d4a6b83b",
+      "src/formal_training.py": "6dbc129746416e81b8922524580d55cb873e815b54df775999d9bf0d18b94991",
+      "src/formal_data.py": "a09efc4c937696b152cf0c824b3ee3eee74112f23ef65d53ca7c4d3ca2fb3212",
+      "src/metrics.py": "1d4828bc6d3fba5592490ff1d1bcf88cf3211557aab9824fd56b2a2a4fbe60c3",
+      "src/common.py": "4edbfb5a6fac402a5b50e98549d9b4c3136d8bf492fbcda9fff44e8c51c5998d"
+    },
+    "model": "Swin-T",
+    "seed": 2,
+    "budget": "full",
+    "microbatch": 4,
+    "effective_batch": 32,
+    "profile": {
+      "device_index": 0,
+      "expected_device_name_contains": "RTX 4060",
+      "precision": "float32",
+      "amp": false,
+      "tf32": false,
+      "matmul_precision": "highest",
+      "cudnn_benchmark": false,
+      "deterministic_algorithms": true,
+      "cublas_workspace_config": ":4096:8",
+      "pin_memory": true,
+      "num_workers": 0,
+      "optimizer_foreach": false,
+      "require_linux_for_formal_training": true
+    },
+    "train_sha256": "ccb29e7c75cd91fa7f58d8dd31847a515789639285f8518ef09dde5c02f0cf35",
+    "val_sha256": "e74dfcbbf791231125f6bc2c46aa5e7d84d69a0e663c99943b1589427648628c",
+    "versions": {
+      "torch": "2.9.1+cu126",
+      "torchvision": "0.24.1+cu126",
+      "timm": "1.0.22",
+      "medmnist": "3.0.2",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "pandas": "2.3.3",
+      "pillow": "12.0.0",
+      "psutil": "7.1.3",
+      "safetensors": "0.8.0",
+      "huggingface_hub": "2.6.0"
+    },
+    "cuda_build": "12.6",
+    "device": {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "index": 0,
+      "total_memory_bytes": 8184725504,
+      "capability": [
+        8,
+        9
+      ]
+    },
+    "python_major_minor": [
+      3,
+      12
+    ]
+  },
+  "best_epoch": 10,
+  "epochs": 15,
+  "best_validation_macro_f1": 0.7434724898840857,
+  "metrics": [
+    {
+      "macro_f1": 0.7330817252724137,
+      "accuracy": 0.8553888130968622,
+      "balanced_accuracy": 0.7587219521314369,
+      "macro_ovr_auc": 0.9803285733385912,
+      "n": 733,
+      "model": "Swin-T",
+      "seed": 2,
+      "budget": "full",
+      "split": "validation",
+      "unit": "image"
+    },
+    {
+      "macro_f1": 0.7434724898840857,
+      "accuracy": 0.8820754716981132,
+      "balanced_accuracy": 0.7667645599484944,
+      "macro_ovr_auc": 0.9850355675621989,
+      "n": 636,
+      "model": "Swin-T",
+      "seed": 2,
+      "budget": "full",
+      "split": "validation",
+      "unit": "lesion"
+    }
+  ],
+  "best_checkpoint": "checkpoints/main/Swin-T/seed2/best.pt",
+  "last_checkpoint": "checkpoints/main/Swin-T/seed2/last.pt",
+  "checkpoint_restore_passed": true,
+  "BN_statistics_fixed": false,
+  "last_backbone_updated": true,
+  "selected_backbone_updated": true,
+  "runtime": {
+    "model": "Swin-T",
+    "seed": 2,
+    "budget": "full",
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "training_driver_versions": [
+      "580.196.07"
+    ],
+    "load_pretrained_s": 0.7141245009988779,
+    "training_wall_s": 1763.4866968689985,
+    "final_restore_validation_s": 3.8630218470007094,
+    "timing_scope": "active train/validation/checkpoint wall time, excludes pretrained load, interruptions and final restore check; a crash may lose uncommitted current-epoch time",
+    "total_parameters": 27524737,
+    "trainable_parameters_head": 5383,
+    "trainable_parameters_finetune": 27524737,
+    "microbatch": 4,
+    "gradient_accumulation": 8,
+    "train_images": 8055,
+    "epochs": 15,
+    "best_epoch": 10,
+    "cuda_peak_allocated_bytes": 972065792,
+    "cuda_peak_reserved_bytes": 1035993088,
+    "peak_sampled_rss_bytes": 3427958784,
+    "peak_sampled_system_used_bytes": 9486266368,
+    "peak_sampled_swap_used_bytes": 0,
+    "minimum_sampled_available_bytes": 23888121856,
+    "memory_sampling_interval_s": 1
+  },
+  "artifacts": {
+    "checkpoints/main/Swin-T/seed2/best.pt": "6dcd3fcb5b0f5d2ffae337397cba3fec7c36682ba3bbd107b0e6dd4881b4299e",
+    "checkpoints/main/Swin-T/seed2/last.pt": "d104a234d2646ff3e5ebbf7e76e31147b1cb86d2735e4ce2d703527a79b44dc8",
+    "outputs/main/runs/Swin-T/seed2/execution_lock.json": "5da63334e584c9645504a086f3f9c23a817f2f0e42c7f074f6d2c26f65311ad0",
+    "outputs/main/runs/Swin-T/seed2/training_history.csv": "7d6c8a32eea6afcfc8d04b7835e33c00b58954a4f44cf6078eb0a5300f0cc2e2",
+    "outputs/main/runs/Swin-T/seed2/runtime.json": "a47f632c8da79dac2f40f23a47a051d47bad958aa445adbc72dc3e74d4f523c2",
+    "outputs/main/runs/Swin-T/seed2/validation_image.csv": "b277722a2a36147249d18fff33fe9554545f0cadbda1b7ef066bfdc347e69df3",
+    "outputs/main/runs/Swin-T/seed2/validation_lesion.csv": "86a5e759d3d8e81cc98d3c827c772413126a0fd113ac2744f8c523d0de8e721a",
+    "outputs/main/runs/Swin-T/seed2/validation_metrics.csv": "8f3f5b9ed46d3b8376747d28bf0b27cec07dd375d2bad156106630a964287400",
+    "outputs/main/runs/Swin-T/seed2/validation_class_metrics.csv": "7f69c5ddf2a72af919ba3ac0c51960bd4185c6080cb2c0fa284d75446fb9c71e"
+  }
+}

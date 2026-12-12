@@ -1,0 +1,8 @@
+name: dermamnist-pilot
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements-lock.txt

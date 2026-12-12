@@ -1,0 +1,29 @@
+{
+  "model": "ResNet18",
+  "seed": 0,
+  "budget": "full",
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "training_driver_versions": [
+    "580.196.07"
+  ],
+  "load_pretrained_s": 0.23338934100002007,
+  "training_wall_s": 761.4024953480002,
+  "final_restore_validation_s": 1.283870271000069,
+  "timing_scope": "active train/validation/checkpoint wall time, excludes pretrained load, interruptions and final restore check; a crash may lose uncommitted current-epoch time",
+  "total_parameters": 11180103,
+  "trainable_parameters_head": 3591,
+  "trainable_parameters_finetune": 11180103,
+  "microbatch": 16,
+  "gradient_accumulation": 2,
+  "train_images": 8055,
+  "epochs": 19,
+  "best_epoch": 14,
+  "cuda_peak_allocated_bytes": 638388736,
+  "cuda_peak_reserved_bytes": 786432000,
+  "peak_sampled_rss_bytes": 3110809600,
+  "peak_sampled_system_used_bytes": 7901847552,
+  "peak_sampled_swap_used_bytes": 0,
+  "minimum_sampled_available_bytes": 25472540672,
+  "memory_sampling_interval_s": 1
+}

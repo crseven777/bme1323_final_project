@@ -1,0 +1,21 @@
+{
+  "warnings": [
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "count": 683
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "count": 683
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "count": 683
+    }
+  ],
+  "convergence_warning_count": 0,
+  "handling": "Warnings retained, finite checks enforced; independent float64 non-BLAS checks saved separately."
+}

@@ -1,0 +1,102 @@
+{
+  "protocol_sha256": "199dffca481305e9abc059e1a4e9c65d54915a7dc60109dfe81ca5daa9e7a4a0",
+  "test_manifest_sha256": "ac09b0e7057ec12a337f36fcd66ec74b9d86143ff8e26ca61265b76d88a22deb",
+  "PCA_checkpoint": "checkpoints/main/PCA_LogReg_best.joblib",
+  "PCA_checkpoint_sha256": "df8063d0f998730bc50464143fbc1d1a41499bf595d5aa496e2ee7fa0c0bb4a7",
+  "runs": [
+    {
+      "model": "ResNet18",
+      "seed": 0,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/ResNet18/seed0/best.pt",
+      "checkpoint_sha256": "c0c8cd7ae69c9c161422f627a9eb8cc1e665ed266eeda127ecf476c1b0b2bd35",
+      "result_sha256": "efa9e15c8ac12826e38ff132cad6a595143920e0f5fc0f72d6b9e676707a9d78"
+    },
+    {
+      "model": "ResNet18",
+      "seed": 1,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/ResNet18/seed1/best.pt",
+      "checkpoint_sha256": "517438c5611aa8c1958d548173ce64b00324927de1d5df09b22bf146de039ea0",
+      "result_sha256": "ec8b7ac4241b0713418ac30d20a827b98021c9d517bc2ad879559bfbc7ff73ab"
+    },
+    {
+      "model": "ResNet18",
+      "seed": 2,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/ResNet18/seed2/best.pt",
+      "checkpoint_sha256": "f43ea86e97a7a6e860cbd6082f6821043a72f613ff717d800eef0651bee3e721",
+      "result_sha256": "f7584dbccbe4d94a39b56c9f1104f6a63c84910668273e627f3e61baea7a5f33"
+    },
+    {
+      "model": "DeiT-Tiny",
+      "seed": 0,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/DeiT-Tiny/seed0/best.pt",
+      "checkpoint_sha256": "66c7ec16705fd4b9ff05a6ec953a9e310b90446e505388b1b619a3487bead995",
+      "result_sha256": "bf11bba2c61851783d762a2aeeb1da8f7eed35e08a0643a09e07469ddf00fe4b"
+    },
+    {
+      "model": "DeiT-Tiny",
+      "seed": 1,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/DeiT-Tiny/seed1/best.pt",
+      "checkpoint_sha256": "212e85280124814aaa0284e62029f24bae3778447bc44bb2ca65b38b2db7074f",
+      "result_sha256": "2a2fd9105e7c0d42e1833c4bbf7833ac281459abf908183a0b56e45cd468eaaf"
+    },
+    {
+      "model": "DeiT-Tiny",
+      "seed": 2,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/DeiT-Tiny/seed2/best.pt",
+      "checkpoint_sha256": "9f3d5995553167fae853afb61265dadb387dcaca42e97cc1a7552e5e2284888c",
+      "result_sha256": "56c14475a49511d633e9d6420e1be5d50322a807efcabb2ed2df50e67cd227dc"
+    },
+    {
+      "model": "Swin-T",
+      "seed": 0,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/Swin-T/seed0/best.pt",
+      "checkpoint_sha256": "6e6b8f3e1b188acc033598d04f8523342a823b78cc964ee6227ac5a3789d39ac",
+      "result_sha256": "0f2f126d671bf171a3d703a554f10577f29d70eeb9897e6192e24cf7627bdb0c"
+    },
+    {
+      "model": "Swin-T",
+      "seed": 1,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/Swin-T/seed1/best.pt",
+      "checkpoint_sha256": "84bddae0efcccbdb3b947dc118540f4cb5fb9661472b56b9791948f6b090d729",
+      "result_sha256": "c0977154c2fa63f694b3326409794a6b484842f701c5ee10bfce6f1b4d68a026"
+    },
+    {
+      "model": "Swin-T",
+      "seed": 2,
+      "budget": "full",
+      "checkpoint": "checkpoints/main/Swin-T/seed2/best.pt",
+      "checkpoint_sha256": "6dcd3fcb5b0f5d2ffae337397cba3fec7c36682ba3bbd107b0e6dd4881b4299e",
+      "result_sha256": "1c8343a306ec3b3f5967eb9d81b7c989a224529c0b1b9f49e72e7f4bf83b606f"
+    },
+    {
+      "model": "ResNet18",
+      "seed": 0,
+      "budget": "half",
+      "checkpoint": "checkpoints/robustness/ResNet18/seed0/best.pt",
+      "checkpoint_sha256": "291098e5fb7fa3726bdb04ab0e071a8115046f63d002a6cb2e209ba110f31f6d",
+      "result_sha256": "4a2018b81a5f8509139e6242aa385d822a9f06eda23119ba1b492b67492af1fe"
+    },
+    {
+      "model": "DeiT-Tiny",
+      "seed": 0,
+      "budget": "half",
+      "checkpoint": "checkpoints/robustness/DeiT-Tiny/seed0/best.pt",
+      "checkpoint_sha256": "433bd38e6f70a59c31f97fe933e3ec7514474cbcd0a6a85420ecbf4fd0154dfd",
+      "result_sha256": "04d1e74dee0c730353416ad71371fa1aaae00bd0e5b3cceeb8c7bd4e23c7843e"
+    }
+  ],
+  "analysis_code_sha256": {
+    "src/formal_evaluation.py": "d7916182361ab8f69d33aa0e15f9d7b9ff2e892edfe3ca73530c2afb56615146",
+    "src/formal_statistics.py": "8af49a3071c05221347dc6e4ff6a85f302df8cc7a5d30715990b727161b9b62e",
+    "src/metrics.py": "1d4828bc6d3fba5592490ff1d1bcf88cf3211557aab9824fd56b2a2a4fbe60c3"
+  },
+  "selection_rule": "validation only; no training after this file is created"
+}

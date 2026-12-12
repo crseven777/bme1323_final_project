@@ -1,0 +1,988 @@
+{
+  "timestamp": "2026-12-10T13:46:26+0800",
+  "section_a": {
+    "passed": true,
+    "checks": {
+      "npz_sha256_matches_lock": true,
+      "npz_md5_matches_medmnist_official_224": true,
+      "npz_shapes": {
+        "train": [
+          7007,
+          224,
+          224,
+          3
+        ],
+        "val": [
+          1003,
+          224,
+          224,
+          3
+        ],
+        "test": [
+          2005,
+          224,
+          224,
+          3
+        ]
+      },
+      "npz_dtypes": {
+        "train": "uint8",
+        "val": "uint8",
+        "test": "uint8"
+      },
+      "native_224_vs_upscaled28_rmse_min": 4.023906707763672,
+      "native_224_vs_upscaled28_rmse_mean": 7.907663507461548,
+      "confirmed_not_upscaled_28": true,
+      "npy_caches": {
+        "data/train_images.npy": {
+          "sha256_match": true,
+          "shape": [
+            7007,
+            224,
+            224,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "data/val_images.npy": {
+          "sha256_match": true,
+          "shape": [
+            1003,
+            224,
+            224,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "data/test_images.npy": {
+          "sha256_match": true,
+          "shape": [
+            2005,
+            224,
+            224,
+            3
+          ],
+          "dtype": "uint8"
+        }
+      },
+      "metadata_sha256_match": true,
+      "split_manifest_rows": 10015,
+      "split_info_exact_match": true,
+      "ham_lesion_and_dx_match": true,
+      "cross_res_verification": {
+        "rows": 10015,
+        "all_nearest_same_group": true,
+        "exact_index_nearest": null,
+        "max_own_rmse": 11.29475212097168
+      },
+      "union_find_partition_exact_bijection": true,
+      "within_group_label_conflicts": 0,
+      "clean_split_priority_replayed_exact": true,
+      "main_manifest_hashes_match_lock": true,
+      "main_manifest_counts": {
+        "train": {
+          "images": 8055,
+          "lesion_groups": 5667,
+          "classes_present": 7
+        },
+        "val": {
+          "images": 733,
+          "lesion_groups": 636,
+          "classes_present": 7
+        },
+        "test": {
+          "images": 1227,
+          "lesion_groups": 1149,
+          "classes_present": 7
+        }
+      },
+      "main_sample_id_overlaps": {
+        "train-val": 0,
+        "train-test": 0,
+        "val-test": 0
+      },
+      "main_lesion_group_overlaps": {
+        "train-val": 0,
+        "train-test": 0,
+        "val-test": 0
+      },
+      "subset_50pct": {
+        "sha256_matches_lock": true,
+        "protocol_sha_matches": true,
+        "replayed_exact_match": true,
+        "all_group_images_retained": true,
+        "images": 4012,
+        "groups": 2833,
+        "classes_present": 7,
+        "subset_val_overlap": 0,
+        "subset_test_overlap": 0
+      }
+    },
+    "issues": []
+  },
+  "section_b": {
+    "passed": true,
+    "checks": {
+      "pretrained_weights": {
+        "ResNet18": {
+          "id": "resnet18.tv_in1k",
+          "revision": "bbd144b3e5565108aad885f145491d11bc6ce807",
+          "exists": true,
+          "sha256_match": true
+        },
+        "DeiT-Tiny": {
+          "id": "deit_tiny_patch16_224.fb_in1k",
+          "revision": "80e968688553f219e4a86f940ed945a23709c16f",
+          "exists": true,
+          "sha256_match": true
+        },
+        "Swin-T": {
+          "id": "swin_tiny_patch4_window7_224.ms_in1k",
+          "revision": "4cc3a7275b50b53a7bec45f32c236ebe64227cff",
+          "exists": true,
+          "sha256_match": true
+        }
+      },
+      "pilot_checkpoint_count": 0,
+      "pca": {
+        "candidates_count": 9,
+        "expected_grid_match": true,
+        "selected_dim": 64,
+        "selected_C": 1.0,
+        "tie_break_verified": true,
+        "best_joblib_dim": 64,
+        "best_joblib_C": 1.0,
+        "best_joblib_not_in_pilot": true,
+        "pca_n_samples": 8055,
+        "scaler_n_samples_seen": 8055,
+        "portability_check": {
+          "passed": true,
+          "max_probability_error": 1.760849486387439e-05,
+          "all_argmax_identical": true,
+          "device": "CPU",
+          "original_PCA_training_device": "Mac CPU",
+          "no_refit": true
+        },
+        "timing_scope": "training_selection includes RGB preprocessing, one shared PCA, 9 scaler/classifier candidate evaluations, checkpoint writes; preflight, restored-model checks, figures/report excluded",
+        "training_selection_wall_s": 2.3774877499963623,
+        "checkpoint_load_and_checks_s": 1.0133872919832356
+      },
+      "ubuntu_env": {
+        "cuda_available": true,
+        "cuda_backward": true,
+        "device": {
+          "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+          "index": 0,
+          "total_memory_bytes": 8184725504,
+          "capability": [
+            8,
+            9
+          ]
+        },
+        "torch_cuda_build": "12.6",
+        "driver": "580.196.07",
+        "precision": "float32",
+        "amp": false,
+        "tf32": false,
+        "deterministic": true,
+        "pip_check_rc": 0
+      },
+      "cuda_smoke": {
+        "ResNet18": {
+          "device": "cuda:0",
+          "microbatch": 16,
+          "checkpoint_restore_passed": true,
+          "head_ok": true,
+          "finetune_ok": true
+        },
+        "DeiT-Tiny": {
+          "device": "cuda:0",
+          "microbatch": 8,
+          "checkpoint_restore_passed": true,
+          "head_ok": true,
+          "finetune_ok": true
+        },
+        "Swin-T": {
+          "device": "cuda:0",
+          "microbatch": 4,
+          "checkpoint_restore_passed": true,
+          "head_ok": true,
+          "finetune_ok": true
+        }
+      }
+    },
+    "runs": {
+      "ResNet18_full_seed0": {
+        "epochs": 19,
+        "best_epoch": 14,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 16,
+        "grad_accum": 2,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": true,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 761.4024953480002,
+        "cuda_peak_allocated_bytes": 638388736,
+        "cuda_peak_reserved_bytes": 786432000,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "ResNet18_full_seed1": {
+        "epochs": 16,
+        "best_epoch": 11,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 16,
+        "grad_accum": 2,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": true,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 707.1937695360002,
+        "cuda_peak_allocated_bytes": 638388736,
+        "cuda_peak_reserved_bytes": 786432000,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "ResNet18_full_seed2": {
+        "epochs": 22,
+        "best_epoch": 17,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 16,
+        "grad_accum": 2,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": true,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 890.7720943249997,
+        "cuda_peak_allocated_bytes": 638388736,
+        "cuda_peak_reserved_bytes": 786432000,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "DeiT-Tiny_full_seed0": {
+        "epochs": 15,
+        "best_epoch": 10,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 8,
+        "grad_accum": 4,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": false,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 793.4516948390001,
+        "cuda_peak_allocated_bytes": 408339456,
+        "cuda_peak_reserved_bytes": 432013312,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "DeiT-Tiny_full_seed1": {
+        "epochs": 16,
+        "best_epoch": 11,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 8,
+        "grad_accum": 4,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": false,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 868.9765604330005,
+        "cuda_peak_allocated_bytes": 408339456,
+        "cuda_peak_reserved_bytes": 432013312,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "DeiT-Tiny_full_seed2": {
+        "epochs": 22,
+        "best_epoch": 21,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": false,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 8,
+        "grad_accum": 4,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": false,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 1182.4375280969998,
+        "cuda_peak_allocated_bytes": 408339456,
+        "cuda_peak_reserved_bytes": 432013312,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "Swin-T_full_seed0": {
+        "epochs": 14,
+        "best_epoch": 9,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 4,
+        "grad_accum": 8,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": false,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 1638.2812567090004,
+        "cuda_peak_allocated_bytes": 972065792,
+        "cuda_peak_reserved_bytes": 1035993088,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "Swin-T_full_seed1": {
+        "epochs": 20,
+        "best_epoch": 15,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 4,
+        "grad_accum": 8,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": false,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 2401.487409565001,
+        "cuda_peak_allocated_bytes": 972065792,
+        "cuda_peak_reserved_bytes": 1035993088,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "Swin-T_full_seed2": {
+        "epochs": 15,
+        "best_epoch": 10,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 4,
+        "grad_accum": 8,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": false,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 1763.4866968689985,
+        "cuda_peak_allocated_bytes": 972065792,
+        "cuda_peak_reserved_bytes": 1035993088,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "ResNet18_half_seed0": {
+        "epochs": 11,
+        "best_epoch": 6,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": true,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 16,
+        "grad_accum": 2,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": true,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 222.6714137350009,
+        "cuda_peak_allocated_bytes": 639666688,
+        "cuda_peak_reserved_bytes": 769654784,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      },
+      "DeiT-Tiny_half_seed0": {
+        "epochs": 22,
+        "best_epoch": 18,
+        "best_epoch_replayed_match": true,
+        "best_val_f1_replayed_err": 0.0,
+        "val_csv_indep_f1_err": 0.0,
+        "val_order_ok": true,
+        "early_stopped_replayed": false,
+        "stop_reason_ok": true,
+        "stage_and_bad_epochs_ok": true,
+        "lr_cosine_max_err": 8.207410445715269e-17,
+        "batches_and_updates_ok": true,
+        "trainable_params_ok": true,
+        "microbatch": 8,
+        "grad_accum": 4,
+        "effective_batch_ok": true,
+        "BN_statistics_fixed": false,
+        "last_backbone_updated": true,
+        "selected_backbone_updated": true,
+        "device": "cuda:0",
+        "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "training_wall_s": 576.7583790799999,
+        "cuda_peak_allocated_bytes": 408339456,
+        "cuda_peak_reserved_bytes": 476053504,
+        "drivers": [
+          "580.196.07"
+        ],
+        "env_observations_count": 1,
+        "manifest_and_lock_ok": true,
+        "artifacts_sha256_ok": true,
+        "best_pt_unique": true,
+        "best_pt_not_pilot": true
+      }
+    },
+    "issues": []
+  },
+  "section_c": {
+    "passed": true,
+    "checks": {
+      "protocol_sha_match": true,
+      "test_manifest_sha_match": true,
+      "pca_checkpoint_sha_match": true,
+      "analysis_code_sha256_match": {
+        "src/formal_evaluation.py": true,
+        "src/formal_statistics.py": true,
+        "src/metrics.py": true
+      },
+      "locked_runs_match": true,
+      "all_runs_code_identity_matches_current": true,
+      "run_lock_details": {
+        "ResNet18_full_seed0": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "ResNet18_full_seed1": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "ResNet18_full_seed2": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "DeiT-Tiny_full_seed0": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "DeiT-Tiny_full_seed1": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "DeiT-Tiny_full_seed2": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "Swin-T_full_seed0": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "Swin-T_full_seed1": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "Swin-T_full_seed2": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "ResNet18_half_seed0": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        },
+        "DeiT-Tiny_half_seed0": {
+          "checkpoint_sha_ok": true,
+          "result_sha_ok": true,
+          "code_identity_ok": true
+        }
+      },
+      "all_12_test_complete_ok": true,
+      "any_tmp_locked": false,
+      "test_details": {
+        "PCA_LogReg_full_seed0": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cpu",
+          "test_inference_and_load_s": 0.5260689240003558,
+          "complete_mtime": 1796820510.8920243
+        },
+        "ResNet18_full_seed0": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 3.041631705000327,
+          "complete_mtime": 1796820514.0040708
+        },
+        "ResNet18_full_seed1": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 2.798163162000492,
+          "complete_mtime": 1796820516.8701136
+        },
+        "ResNet18_full_seed2": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 2.2660233279984823,
+          "complete_mtime": 1796820519.2061484
+        },
+        "DeiT-Tiny_full_seed0": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 2.9201561240006413,
+          "complete_mtime": 1796820522.196193
+        },
+        "DeiT-Tiny_full_seed1": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 3.2694782319995284,
+          "complete_mtime": 1796820525.5342429
+        },
+        "DeiT-Tiny_full_seed2": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 2.8976010650003445,
+          "complete_mtime": 1796820528.501287
+        },
+        "Swin-T_full_seed0": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 6.778821531999711,
+          "complete_mtime": 1796820535.352389
+        },
+        "Swin-T_full_seed1": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 6.666804758999206,
+          "complete_mtime": 1796820542.0894895
+        },
+        "Swin-T_full_seed2": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 6.928495557998758,
+          "complete_mtime": 1796820549.0895936
+        },
+        "ResNet18_half_seed0": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 2.7381675870001345,
+          "complete_mtime": 1796820551.8976355
+        },
+        "DeiT-Tiny_half_seed0": {
+          "lock_sha_ok": true,
+          "artifacts_ok": true,
+          "has_tmp_locked": false,
+          "device": "cuda:0",
+          "test_inference_and_load_s": 3.808281943000111,
+          "complete_mtime": 1796820555.7756934
+        }
+      },
+      "final_report_artifacts": {
+        "test_lock_sha_ok": true,
+        "report_source_sha_ok": true,
+        "all_files_sha_ok": true,
+        "file_count": 13
+      },
+      "stage_exit_status": {
+        "PCA_LogReg": {
+          "status": "completed",
+          "pid": 33326,
+          "process_state": "exited",
+          "process_exit_verified": true,
+          "started_at": "2026-12-08T21:12:42+0800",
+          "completed_at": "2026-12-08T21:12:45+0800"
+        },
+        "ResNet18": {
+          "status": "completed",
+          "pid": 11502,
+          "process_state": "exited",
+          "process_exit_verified": true,
+          "started_at": "2026-12-09T17:11:09+0800",
+          "completed_at": "2026-12-09T17:50:36+0800"
+        },
+        "DeiT-Tiny": {
+          "status": "completed",
+          "pid": 14663,
+          "process_state": "exited",
+          "process_exit_verified": true,
+          "started_at": "2026-12-09T17:56:14+0800",
+          "completed_at": "2026-12-09T18:43:47+0800"
+        },
+        "Swin-T": {
+          "status": "completed",
+          "pid": 18918,
+          "process_state": "exited",
+          "process_exit_verified": true,
+          "started_at": "2026-12-09T18:50:58+0800",
+          "completed_at": "2026-12-09T20:27:59+0800"
+        },
+        "ResNet18_50pct": {
+          "status": "completed",
+          "pid": 30076,
+          "process_state": "exited",
+          "process_exit_verified": true,
+          "started_at": "2026-12-09T20:32:32+0800",
+          "completed_at": "2026-12-09T20:36:18+0800"
+        },
+        "DeiT-Tiny_50pct": {
+          "status": "completed",
+          "pid": 31007,
+          "process_state": "exited",
+          "process_exit_verified": true,
+          "started_at": "2026-12-09T20:37:31+0800",
+          "completed_at": "2026-12-09T20:47:11+0800"
+        },
+        "test_statistics": {
+          "status": "completed",
+          "pid": 32178,
+          "process_state": "exited",
+          "process_exit_verified": true,
+          "started_at": null,
+          "completed_at": null
+        }
+      },
+      "console_logs": {
+        "ResNet18_full_console.log": {
+          "exists": true,
+          "has_exit_message": true,
+          "tail": [
+            "{\"stage\": \"ResNet18\", \"verified_seeds\": [0, 1, 2], \"completed\": true, \"next_stage_started\": false, \"process_exit_checked\": true}",
+            "Requested command finished. No next model was started or queued.",
+            "This model stage has finished and exited. No next model was started."
+          ]
+        },
+        "DeiT-Tiny_full_console.log": {
+          "exists": true,
+          "has_exit_message": true,
+          "tail": [
+            "{\"stage\": \"DeiT-Tiny\", \"verified_seeds\": [0, 1, 2], \"completed\": true, \"next_stage_started\": false, \"process_exit_checked\": true}",
+            "Requested command finished. No next model was started or queued.",
+            "This model stage has finished and exited. No next model was started."
+          ]
+        },
+        "Swin-T_full_console.log": {
+          "exists": true,
+          "has_exit_message": true,
+          "tail": [
+            "{\"stage\": \"Swin-T\", \"verified_seeds\": [0, 1, 2], \"completed\": true, \"next_stage_started\": false, \"process_exit_checked\": true}",
+            "Requested command finished. No next model was started or queued.",
+            "This model stage has finished and exited. No next model was started."
+          ]
+        },
+        "ResNet18_half_console.log": {
+          "exists": true,
+          "has_exit_message": true,
+          "tail": [
+            "{\"stage\": \"ResNet18_50pct\", \"verified_seeds\": [0], \"completed\": true, \"next_stage_started\": false, \"process_exit_checked\": true}",
+            "Requested command finished. No next model was started or queued.",
+            "This model stage has finished and exited. No next model was started."
+          ]
+        },
+        "DeiT-Tiny_half_console.log": {
+          "exists": true,
+          "has_exit_message": true,
+          "tail": [
+            "{\"stage\": \"DeiT-Tiny_50pct\", \"verified_seeds\": [0], \"completed\": true, \"next_stage_started\": false, \"process_exit_checked\": true}",
+            "Requested command finished. No next model was started or queued.",
+            "This model stage has finished and exited. No next model was started."
+          ]
+        },
+        "final_test_console.log": {
+          "exists": true,
+          "has_exit_message": true,
+          "tail": [
+            "Test/statistics artifacts verified; no model was started.",
+            "Requested command finished. No next model was started or queued.",
+            "Final evaluation has completed and its process has exited."
+          ]
+        }
+      }
+    },
+    "timestamps": {
+      "max_train_result_mtime": "2026-12-09T20:47:10+0800",
+      "test_checkpoint_lock_mtime": "2026-12-09T20:48:30+0800",
+      "min_test_complete_mtime": "2026-12-09T20:48:30+0800",
+      "chronological_order_ok_auxiliary": true
+    },
+    "issues": []
+  },
+  "section_d": {
+    "passed": false,
+    "checks": {
+      "all_predictions_valid_and_aligned": true,
+      "all_24_confusion_matrices_exact": true,
+      "lesion_count": 1149,
+      "image_count": 1227,
+      "sd_definition_verified": "sample SD (ddof=1)",
+      "alt_seed_2026_primary_ci": [
+        -0.02101841993680503,
+        0.05940142449757199
+      ]
+    },
+    "recomputed": {
+      "bootstrap": {
+        "main_PCA_LogReg_MacroF1": {
+          "estimate": 0.3499992568375741,
+          "ci_lower": 0.3124095291856631,
+          "ci_upper": 0.38764410297693924
+        },
+        "main_ResNet18_MacroF1": {
+          "estimate": 0.7620188499016308,
+          "ci_lower": 0.7127517981593308,
+          "ci_upper": 0.8054237072811276
+        },
+        "main_DeiT-Tiny_MacroF1": {
+          "estimate": 0.7810582785069831,
+          "ci_lower": 0.7353588968738748,
+          "ci_upper": 0.8238209445001881
+        },
+        "main_Swin-T_MacroF1": {
+          "estimate": 0.8109275999153395,
+          "ci_lower": 0.7738470331668624,
+          "ci_upper": 0.8474435872346809
+        },
+        "main_DeiT-Tiny_minus_ResNet18": {
+          "estimate": 0.019039428605352238,
+          "ci_lower": -0.02030474578737397,
+          "ci_upper": 0.05894615033784621
+        },
+        "main_Swin-T_minus_ResNet18": {
+          "estimate": 0.048908750013708646,
+          "ci_lower": 0.007145030388083227,
+          "ci_upper": 0.09785552312442591
+        },
+        "main_Swin-T_minus_DeiT-Tiny": {
+          "estimate": 0.02986932140835641,
+          "ci_lower": -0.006071687930629074,
+          "ci_upper": 0.07054858301306703
+        },
+        "main_ResNet18_minus_PCA_LogReg": {
+          "estimate": 0.4120195930640567,
+          "ci_lower": 0.35641806682006405,
+          "ci_upper": 0.4664174364778149
+        },
+        "main_DeiT-Tiny_minus_PCA_LogReg": {
+          "estimate": 0.43105902166940896,
+          "ci_lower": 0.3786319333685434,
+          "ci_upper": 0.481579260713635
+        },
+        "main_Swin-T_minus_PCA_LogReg": {
+          "estimate": 0.46092834307776537,
+          "ci_lower": 0.4117500939947677,
+          "ci_upper": 0.5097806662006747
+        },
+        "robustness_delta100_seed0": {
+          "estimate": -0.012144381363429657,
+          "ci_lower": -0.06478695055890527,
+          "ci_upper": 0.03844118520903702
+        },
+        "robustness_delta50_seed0": {
+          "estimate": 0.14664130931920227,
+          "ci_lower": 0.07855702145650957,
+          "ci_upper": 0.2102349146419714
+        },
+        "robustness_change_delta50_minus_delta100_seed0": {
+          "estimate": 0.15878569068263193,
+          "ci_lower": 0.06832207706314107,
+          "ci_upper": 0.2458587901465975
+        }
+      },
+      "per_run_lesion_macro_f1": {
+        "PCA_LogReg_full_seed0": 0.3499992568375741,
+        "ResNet18_full_seed0": 0.7642210654491457,
+        "ResNet18_full_seed1": 0.7397033812473552,
+        "ResNet18_full_seed2": 0.7821321030083916,
+        "DeiT-Tiny_full_seed0": 0.752076684085716,
+        "DeiT-Tiny_full_seed1": 0.7797949666026367,
+        "DeiT-Tiny_full_seed2": 0.8113031848325966,
+        "Swin-T_full_seed0": 0.8059149683237721,
+        "Swin-T_full_seed1": 0.8005305966946138,
+        "Swin-T_full_seed2": 0.8263372347276327,
+        "ResNet18_half_seed0": 0.6071037450153235,
+        "DeiT-Tiny_half_seed0": 0.7537450543345258
+      }
+    },
+    "errors": {
+      "max_lesion_prob_aggregation_err": 9.000000011916143e-08,
+      "max_metric_err_vs_final_metrics_csv": 1.1102230246251565e-16,
+      "max_class_metric_err_vs_final_class_csv": 1.1102230246251565e-16,
+      "max_summary_err_vs_final_metrics_summary_csv": 1.6132928326584306e-16,
+      "max_main_table_err_vs_main_result_table_csv": 5.551115123125783e-17,
+      "max_boot_point_err": 8.326672684688674e-17,
+      "max_boot_ci_err": 1.8735013540549517e-16,
+      "max_boot_draw_err_vs_npz": 2.983724378680108e-16,
+      "tolerance": 1e-12
+    }
+  }
+}

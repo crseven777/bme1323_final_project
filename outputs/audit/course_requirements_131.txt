@@ -1,0 +1,18 @@
+Minimum Project Requirements
+• Define one primary question, outcome, and metric. Identify the unit of analysis,
+  such as a patient, participant, lesion, slide, document, or molecule.
+• Compare at least two approaches. For prediction projects, use a statistical
+  baseline and a learning model. For auditing or generation projects, use a simple
+  reference method and a learned method.
+• Keep evaluation independent. Group related records in the same split. Fit
+  preprocessing, tune models, and select thresholds using training or validation
+  data.
+• Report effect sizes and uncertainty. Include a confidence interval for the primary
+  comparison. When methods are tested on the same cases, use a paired analysis
+  where appropriate.
+• Run one robustness check. Examples include changing the classification
+  threshold, label budget, hospital split, or clustering settings.
+• Submit reproducible R or Python code. Document the data version, inclusion
+  criteria, split rules, and random seeds.
+                                                                                  131
+

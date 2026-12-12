@@ -1,0 +1,48 @@
+{
+  "model": "Swin-T",
+  "device": "cuda:0",
+  "microbatch": 4,
+  "scope": "bounded smoke only; not formal training",
+  "input_shape": [
+    4,
+    3,
+    224,
+    224
+  ],
+  "output_shape": [
+    4,
+    7
+  ],
+  "stages": [
+    {
+      "train_loss": 1.9294822216033936,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "seconds": 0.4256149530001494,
+      "stage": "head",
+      "head_changed": true,
+      "backbone_changed": false
+    },
+    {
+      "train_loss": 1.6871252059936523,
+      "batches": 2,
+      "optimizer_updates": 1,
+      "seconds": 0.3880125039995619,
+      "stage": "finetune",
+      "head_changed": true,
+      "backbone_changed": true
+    }
+  ],
+  "checkpoint_restore_passed": true,
+  "code_sha256": {
+    "run_main.py": "51a4c064500f287413605bcfac52fcb8d156c8dfdf522b569933c12831e0f191",
+    "configs/ubuntu.yaml": "621f116da686ac6dca8b63c2bc84ef969f7dc17203ea6421b743cac31f6b254e",
+    "configs/main.yaml": "434bb54a45cc268c08130d0cb86b6e59ba04e6fceca3d31a47bd969978fb3ed1",
+    "configs/pretrained_revisions.json": "817dfd8abbcb7cb5d67aadcf3a4a5c8c19755458295bbe2c0aaf1746372e00ba",
+    "src/formal_runtime.py": "c45ce447abb090e5340b6d544ecc7c0fd3b238c74a67d0f692d747a7d4a6b83b",
+    "src/formal_training.py": "6dbc129746416e81b8922524580d55cb873e815b54df775999d9bf0d18b94991",
+    "src/formal_data.py": "a09efc4c937696b152cf0c824b3ee3eee74112f23ef65d53ca7c4d3ca2fb3212",
+    "src/metrics.py": "1d4828bc6d3fba5592490ff1d1bcf88cf3211557aab9824fd56b2a2a4fbe60c3",
+    "src/common.py": "4edbfb5a6fac402a5b50e98549d9b4c3136d8bf492fbcda9fff44e8c51c5998d"
+  }
+}

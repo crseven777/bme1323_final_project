@@ -1,0 +1,18 @@
+[
+  {
+    "time": "2026-12-09T17:23:53+0800",
+    "action": "start",
+    "driver_version": "580.196.07",
+    "driver_changed": false,
+    "device": {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "index": 0,
+      "total_memory_bytes": 8184725504,
+      "capability": [
+        8,
+        9
+      ]
+    },
+    "cuda_build": "12.6"
+  }
+]

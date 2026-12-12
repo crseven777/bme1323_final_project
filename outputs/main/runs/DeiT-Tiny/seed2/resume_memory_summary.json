@@ -1,0 +1,9 @@
+{
+  "peak_sampled_rss_bytes": 2967535616,
+  "peak_sampled_system_used_bytes": 8228159488,
+  "peak_sampled_swap_used_bytes": 0,
+  "minimum_sampled_available_bytes": 25146228736,
+  "memory_sampling_interval_s": 1,
+  "cuda_peak_allocated_bytes": 408339456,
+  "cuda_peak_reserved_bytes": 432013312
+}
